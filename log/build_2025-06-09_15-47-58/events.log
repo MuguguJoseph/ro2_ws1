@@ -1,0 +1,1088 @@
+[0.000000] (-) TimerEvent: {}
+[0.000334] (minimal_opcua_test) JobQueued: {'identifier': 'minimal_opcua_test', 'dependencies': OrderedDict()}
+[0.000459] (my_cpp_pkg) JobQueued: {'identifier': 'my_cpp_pkg', 'dependencies': OrderedDict()}
+[0.000518] (my_robot_interfaces) JobQueued: {'identifier': 'my_robot_interfaces', 'dependencies': OrderedDict()}
+[0.000567] (turtlesim_catch_them_all) JobQueued: {'identifier': 'turtlesim_catch_them_all', 'dependencies': OrderedDict()}
+[0.000613] (my_py_pkg) JobQueued: {'identifier': 'my_py_pkg', 'dependencies': OrderedDict([('my_robot_interfaces', '/home/mugugu/ros2_ws/install/my_robot_interfaces')])}
+[0.000667] (my_robot_bringup) JobQueued: {'identifier': 'my_robot_bringup', 'dependencies': OrderedDict([('my_robot_interfaces', '/home/mugugu/ros2_ws/install/my_robot_interfaces'), ('my_py_pkg', '/home/mugugu/ros2_ws/install/my_py_pkg')])}
+[0.000720] (my_robot_interfaces) JobStarted: {'identifier': 'my_robot_interfaces'}
+[0.017593] (minimal_opcua_test) JobStarted: {'identifier': 'minimal_opcua_test'}
+[0.035131] (my_cpp_pkg) JobStarted: {'identifier': 'my_cpp_pkg'}
+[0.047106] (turtlesim_catch_them_all) JobStarted: {'identifier': 'turtlesim_catch_them_all'}
+[0.072161] (my_robot_interfaces) JobProgress: {'identifier': 'my_robot_interfaces', 'progress': 'cmake'}
+[0.074154] (my_robot_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/mugugu/ros2_ws/src/my_robot_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/mugugu/ros2_ws/install/my_robot_interfaces'], 'cwd': '/home/mugugu/ros2_ws/build/my_robot_interfaces', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mugugu'), ('LC_TIME', 'sw_KE'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mugugu'), ('OLDPWD', '/home/mugugu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'sw_KE'), ('MANAGERPID', '1794'), ('SYSTEMD_EXEC_PID', '1956'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '7848'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mugugu'), ('JOURNAL_STREAM', '8:18570'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mugugu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926'), ('INVOCATION_ID', 'fd18e0b324de4b279fe602a3775c7f57'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'sw_KE'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'sw_KE'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WD2172'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'sw_KE'), ('TERMINATOR_UUID', 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'sw_KE'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'sw_KE'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mugugu/ros2_ws/build/my_robot_interfaces'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'sw_KE'), ('LC_PAPER', 'sw_KE'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.097963] (-) TimerEvent: {}
+[0.198808] (-) TimerEvent: {}
+[0.299622] (-) TimerEvent: {}
+[0.400490] (-) TimerEvent: {}
+[0.501285] (-) TimerEvent: {}
+[0.602097] (-) TimerEvent: {}
+[0.702902] (-) TimerEvent: {}
+[0.803604] (-) TimerEvent: {}
+[0.904331] (-) TimerEvent: {}
+[1.005018] (-) TimerEvent: {}
+[1.105887] (-) TimerEvent: {}
+[1.137447] (my_cpp_pkg) JobProgress: {'identifier': 'my_cpp_pkg', 'progress': 'cmake'}
+[1.141866] (my_cpp_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/mugugu/ros2_ws/src/my_cpp_pkg', '-DCMAKE_INSTALL_PREFIX=/home/mugugu/ros2_ws/install/my_cpp_pkg'], 'cwd': '/home/mugugu/ros2_ws/build/my_cpp_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mugugu'), ('LC_TIME', 'sw_KE'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mugugu'), ('OLDPWD', '/home/mugugu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'sw_KE'), ('MANAGERPID', '1794'), ('SYSTEMD_EXEC_PID', '1956'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '7848'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mugugu'), ('JOURNAL_STREAM', '8:18570'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mugugu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926'), ('INVOCATION_ID', 'fd18e0b324de4b279fe602a3775c7f57'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'sw_KE'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'sw_KE'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WD2172'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'sw_KE'), ('TERMINATOR_UUID', 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'sw_KE'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'sw_KE'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mugugu/ros2_ws/build/my_cpp_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'sw_KE'), ('LC_PAPER', 'sw_KE'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.206107] (-) TimerEvent: {}
+[1.307009] (-) TimerEvent: {}
+[1.407905] (-) TimerEvent: {}
+[1.508813] (-) TimerEvent: {}
+[1.609748] (-) TimerEvent: {}
+[1.710671] (-) TimerEvent: {}
+[1.811603] (-) TimerEvent: {}
+[1.912537] (-) TimerEvent: {}
+[2.013447] (-) TimerEvent: {}
+[2.114337] (-) TimerEvent: {}
+[2.215297] (-) TimerEvent: {}
+[2.316211] (-) TimerEvent: {}
+[2.390729] (my_robot_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.394648] (my_robot_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.395036] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.395495] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.395785] (my_robot_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.396086] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.396759] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.397095] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.397404] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.397667] (my_robot_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.397928] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.400982] (my_robot_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.401504] (my_robot_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.401814] (my_robot_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.402119] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[2.402875] (my_robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.403262] (my_robot_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.403594] (my_cpp_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[2.405208] (my_cpp_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.405584] (my_cpp_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.405873] (my_cpp_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.406192] (my_cpp_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.406700] (my_cpp_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.407140] (my_cpp_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.407485] (my_cpp_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.407773] (my_cpp_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.408083] (my_cpp_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.408397] (my_cpp_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.408676] (my_cpp_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.408950] (my_cpp_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.417077] (-) TimerEvent: {}
+[2.518575] (-) TimerEvent: {}
+[2.556259] (my_robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.618785] (-) TimerEvent: {}
+[2.719739] (-) TimerEvent: {}
+[2.820717] (-) TimerEvent: {}
+[2.921787] (-) TimerEvent: {}
+[2.933906] (my_cpp_pkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.021996] (-) TimerEvent: {}
+[3.122967] (-) TimerEvent: {}
+[3.223879] (-) TimerEvent: {}
+[3.323951] (my_cpp_pkg) StdoutLine: {'line': b'-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.324758] (-) TimerEvent: {}
+[3.425656] (-) TimerEvent: {}
+[3.526409] (-) TimerEvent: {}
+[3.559364] (my_cpp_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[3.580359] (my_cpp_pkg) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[3.616680] (my_cpp_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[3.626607] (-) TimerEvent: {}
+[3.673132] (my_cpp_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.726843] (-) TimerEvent: {}
+[3.761716] (my_cpp_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.827128] (-) TimerEvent: {}
+[3.927909] (-) TimerEvent: {}
+[3.984114] (my_cpp_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.996748] (my_cpp_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[4.024909] (my_robot_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[4.028096] (-) TimerEvent: {}
+[4.128991] (-) TimerEvent: {}
+[4.230196] (-) TimerEvent: {}
+[4.290210] (turtlesim_catch_them_all) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/turtlesim_catch_them_all', 'build', '--build-base', '/home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build', 'install', '--record', '/home/mugugu/ros2_ws/build/turtlesim_catch_them_all/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/mugugu/ros2_ws/src/turtlesim_catch_them_all', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'mugugu', 'LC_TIME': 'sw_KE', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/mugugu', 'OLDPWD': '/home/mugugu', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'sw_KE', 'MANAGERPID': '1794', 'SYSTEMD_EXEC_PID': '1956', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7848', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'mugugu', 'JOURNAL_STREAM': '8:18570', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'mugugu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926', 'INVOCATION_ID': 'fd18e0b324de4b279fe602a3775c7f57', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'sw_KE', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'LC_TELEPHONE': 'sw_KE', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WD2172', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'sw_KE', 'TERMINATOR_UUID': 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'sw_KE', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'sw_KE', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/mugugu/ros2_ws/build/turtlesim_catch_them_all', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/mugugu/ros2_ws/build/turtlesim_catch_them_all/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'sw_KE', 'LC_PAPER': 'sw_KE', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[4.308565] (minimal_opcua_test) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/minimal_opcua_test', 'build', '--build-base', '/home/mugugu/ros2_ws/build/minimal_opcua_test/build', 'install', '--record', '/home/mugugu/ros2_ws/build/minimal_opcua_test/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/mugugu/ros2_ws/src/minimal_opcua_test', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'mugugu', 'LC_TIME': 'sw_KE', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/mugugu', 'OLDPWD': '/home/mugugu', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'sw_KE', 'MANAGERPID': '1794', 'SYSTEMD_EXEC_PID': '1956', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7848', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'mugugu', 'JOURNAL_STREAM': '8:18570', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'mugugu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926', 'INVOCATION_ID': 'fd18e0b324de4b279fe602a3775c7f57', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'sw_KE', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'LC_TELEPHONE': 'sw_KE', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WD2172', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'sw_KE', 'TERMINATOR_UUID': 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'sw_KE', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'sw_KE', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/mugugu/ros2_ws/build/minimal_opcua_test', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'sw_KE', 'LC_PAPER': 'sw_KE', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[4.330403] (-) TimerEvent: {}
+[4.431463] (-) TimerEvent: {}
+[4.447166] (my_cpp_pkg) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[4.531665] (-) TimerEvent: {}
+[4.557637] (my_cpp_pkg) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[4.631867] (-) TimerEvent: {}
+[4.732802] (-) TimerEvent: {}
+[4.733728] (my_cpp_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[4.787872] (my_cpp_pkg) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[4.833015] (-) TimerEvent: {}
+[4.933440] (my_robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.934244] (-) TimerEvent: {}
+[5.035128] (-) TimerEvent: {}
+[5.074910] (my_cpp_pkg) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[5.076578] (my_cpp_pkg) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[5.135269] (-) TimerEvent: {}
+[5.236211] (-) TimerEvent: {}
+[5.338207] (-) TimerEvent: {}
+[5.424344] (my_cpp_pkg) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[5.438277] (my_cpp_pkg) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[5.439229] (-) TimerEvent: {}
+[5.540242] (-) TimerEvent: {}
+[5.646221] (turtlesim_catch_them_all) StdoutLine: {'line': b'running egg_info\n'}
+[5.647189] (-) TimerEvent: {}
+[5.652189] (turtlesim_catch_them_all) StdoutLine: {'line': b'creating ../../build/turtlesim_catch_them_all/turtlesim_catch_them_all.egg-info\n'}
+[5.655718] (turtlesim_catch_them_all) StdoutLine: {'line': b'writing ../../build/turtlesim_catch_them_all/turtlesim_catch_them_all.egg-info/PKG-INFO\n'}
+[5.656449] (turtlesim_catch_them_all) StdoutLine: {'line': b'writing dependency_links to ../../build/turtlesim_catch_them_all/turtlesim_catch_them_all.egg-info/dependency_links.txt\n'}
+[5.657081] (turtlesim_catch_them_all) StdoutLine: {'line': b'writing entry points to ../../build/turtlesim_catch_them_all/turtlesim_catch_them_all.egg-info/entry_points.txt\n'}
+[5.657722] (turtlesim_catch_them_all) StdoutLine: {'line': b'writing requirements to ../../build/turtlesim_catch_them_all/turtlesim_catch_them_all.egg-info/requires.txt\n'}
+[5.667355] (turtlesim_catch_them_all) StdoutLine: {'line': b'writing top-level names to ../../build/turtlesim_catch_them_all/turtlesim_catch_them_all.egg-info/top_level.txt\n'}
+[5.668037] (turtlesim_catch_them_all) StdoutLine: {'line': b"writing manifest file '../../build/turtlesim_catch_them_all/turtlesim_catch_them_all.egg-info/SOURCES.txt'\n"}
+[5.668628] (turtlesim_catch_them_all) StdoutLine: {'line': b"reading manifest file '../../build/turtlesim_catch_them_all/turtlesim_catch_them_all.egg-info/SOURCES.txt'\n"}
+[5.672460] (turtlesim_catch_them_all) StdoutLine: {'line': b"writing manifest file '../../build/turtlesim_catch_them_all/turtlesim_catch_them_all.egg-info/SOURCES.txt'\n"}
+[5.676480] (turtlesim_catch_them_all) StdoutLine: {'line': b'running build\n'}
+[5.677138] (turtlesim_catch_them_all) StdoutLine: {'line': b'running build_py\n'}
+[5.677672] (turtlesim_catch_them_all) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build\n'}
+[5.678235] (turtlesim_catch_them_all) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build/lib\n'}
+[5.678784] (turtlesim_catch_them_all) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build/lib/turtlesim_catch_them_all\n'}
+[5.679363] (turtlesim_catch_them_all) StdoutLine: {'line': b'copying turtlesim_catch_them_all/__init__.py -> /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build/lib/turtlesim_catch_them_all\n'}
+[5.679912] (turtlesim_catch_them_all) StdoutLine: {'line': b'copying turtlesim_catch_them_all/turtle_spawner.py -> /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build/lib/turtlesim_catch_them_all\n'}
+[5.680747] (turtlesim_catch_them_all) StdoutLine: {'line': b'copying turtlesim_catch_them_all/turtle_controller.py -> /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build/lib/turtlesim_catch_them_all\n'}
+[5.681369] (turtlesim_catch_them_all) StdoutLine: {'line': b'running install\n'}
+[5.681880] (turtlesim_catch_them_all) StdoutLine: {'line': b'running install_lib\n'}
+[5.683675] (turtlesim_catch_them_all) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages/turtlesim_catch_them_all\n'}
+[5.684483] (turtlesim_catch_them_all) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build/lib/turtlesim_catch_them_all/__init__.py -> /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages/turtlesim_catch_them_all\n'}
+[5.685249] (turtlesim_catch_them_all) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build/lib/turtlesim_catch_them_all/turtle_spawner.py -> /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages/turtlesim_catch_them_all\n'}
+[5.685828] (turtlesim_catch_them_all) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build/lib/turtlesim_catch_them_all/turtle_controller.py -> /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages/turtlesim_catch_them_all\n'}
+[5.686639] (minimal_opcua_test) StdoutLine: {'line': b'running egg_info\n'}
+[5.687477] (turtlesim_catch_them_all) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages/turtlesim_catch_them_all/__init__.py to __init__.cpython-310.pyc\n'}
+[5.688287] (turtlesim_catch_them_all) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages/turtlesim_catch_them_all/turtle_spawner.py to turtle_spawner.cpython-310.pyc\n'}
+[5.689963] (minimal_opcua_test) StdoutLine: {'line': b'creating ../../build/minimal_opcua_test/minimal_opcua_test.egg-info\n'}
+[5.690777] (turtlesim_catch_them_all) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages/turtlesim_catch_them_all/turtle_controller.py to turtle_controller.cpython-310.pyc\n'}
+[5.691556] (minimal_opcua_test) StdoutLine: {'line': b'writing ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/PKG-INFO\n'}
+[5.692359] (minimal_opcua_test) StdoutLine: {'line': b'writing dependency_links to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/dependency_links.txt\n'}
+[5.693127] (turtlesim_catch_them_all) StdoutLine: {'line': b'running install_data\n'}
+[5.694667] (minimal_opcua_test) StdoutLine: {'line': b'writing entry points to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/entry_points.txt\n'}
+[5.695803] (turtlesim_catch_them_all) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/ament_index\n'}
+[5.696558] (minimal_opcua_test) StdoutLine: {'line': b'writing requirements to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/requires.txt\n'}
+[5.697113] (turtlesim_catch_them_all) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/ament_index/resource_index\n'}
+[5.697724] (turtlesim_catch_them_all) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/ament_index/resource_index/packages\n'}
+[5.698262] (minimal_opcua_test) StdoutLine: {'line': b'writing top-level names to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/top_level.txt\n'}
+[5.698744] (turtlesim_catch_them_all) StdoutLine: {'line': b'copying resource/turtlesim_catch_them_all -> /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/ament_index/resource_index/packages\n'}
+[5.699282] (turtlesim_catch_them_all) StdoutLine: {'line': b'copying package.xml -> /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all\n'}
+[5.699796] (minimal_opcua_test) StdoutLine: {'line': b"writing manifest file '../../build/minimal_opcua_test/minimal_opcua_test.egg-info/SOURCES.txt'\n"}
+[5.700359] (turtlesim_catch_them_all) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.704934] (minimal_opcua_test) StdoutLine: {'line': b"reading manifest file '../../build/minimal_opcua_test/minimal_opcua_test.egg-info/SOURCES.txt'\n"}
+[5.708126] (turtlesim_catch_them_all) StdoutLine: {'line': b'Copying ../../build/turtlesim_catch_them_all/turtlesim_catch_them_all.egg-info to /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages/turtlesim_catch_them_all-0.0.0-py3.10.egg-info\n'}
+[5.709274] (minimal_opcua_test) StdoutLine: {'line': b"writing manifest file '../../build/minimal_opcua_test/minimal_opcua_test.egg-info/SOURCES.txt'\n"}
+[5.709999] (minimal_opcua_test) StdoutLine: {'line': b'running build\n'}
+[5.710855] (minimal_opcua_test) StdoutLine: {'line': b'running build_py\n'}
+[5.711658] (minimal_opcua_test) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/build/minimal_opcua_test/build\n'}
+[5.712549] (minimal_opcua_test) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib\n'}
+[5.713398] (minimal_opcua_test) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test\n'}
+[5.714097] (minimal_opcua_test) StdoutLine: {'line': b'copying minimal_opcua_test/min_write_read.py -> /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test\n'}
+[5.714775] (minimal_opcua_test) StdoutLine: {'line': b'copying minimal_opcua_test/min_opcua_connect_only.py -> /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test\n'}
+[5.715342] (turtlesim_catch_them_all) StdoutLine: {'line': b'running install_scripts\n'}
+[5.716117] (minimal_opcua_test) StdoutLine: {'line': b'copying minimal_opcua_test/__init__.py -> /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test\n'}
+[5.716654] (minimal_opcua_test) StdoutLine: {'line': b'copying minimal_opcua_test/min_write_once_only.py -> /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test\n'}
+[5.717198] (minimal_opcua_test) StdoutLine: {'line': b'copying minimal_opcua_test/minimal_opcua_node.py -> /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test\n'}
+[5.717760] (minimal_opcua_test) StdoutLine: {'line': b'copying minimal_opcua_test/min_write_onyl.py -> /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test\n'}
+[5.718293] (minimal_opcua_test) StdoutLine: {'line': b'copying minimal_opcua_test/min_write_read_pose.py -> /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test\n'}
+[5.720287] (minimal_opcua_test) StdoutLine: {'line': b'running install\n'}
+[5.722240] (minimal_opcua_test) StdoutLine: {'line': b'running install_lib\n'}
+[5.725858] (minimal_opcua_test) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test\n'}
+[5.727373] (minimal_opcua_test) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_read.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test\n'}
+[5.728267] (minimal_opcua_test) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_opcua_connect_only.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test\n'}
+[5.728911] (minimal_opcua_test) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/__init__.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test\n'}
+[5.730116] (minimal_opcua_test) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_once_only.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test\n'}
+[5.730798] (minimal_opcua_test) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/minimal_opcua_node.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test\n'}
+[5.731471] (minimal_opcua_test) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_onyl.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test\n'}
+[5.732334] (minimal_opcua_test) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_read_pose.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test\n'}
+[5.732939] (minimal_opcua_test) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_read.py to min_write_read.cpython-310.pyc\n'}
+[5.737354] (minimal_opcua_test) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_opcua_connect_only.py to min_opcua_connect_only.cpython-310.pyc\n'}
+[5.741659] (minimal_opcua_test) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/__init__.py to __init__.cpython-310.pyc\n'}
+[5.742794] (minimal_opcua_test) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_once_only.py to min_write_once_only.cpython-310.pyc\n'}
+[5.746547] (minimal_opcua_test) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/minimal_opcua_node.py to minimal_opcua_node.cpython-310.pyc\n'}
+[5.747442] (-) TimerEvent: {}
+[5.750490] (minimal_opcua_test) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_onyl.py to min_write_onyl.cpython-310.pyc\n'}
+[5.753990] (minimal_opcua_test) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_read_pose.py to min_write_read_pose.cpython-310.pyc\n'}
+[5.759925] (minimal_opcua_test) StdoutLine: {'line': b'running install_data\n'}
+[5.761075] (minimal_opcua_test) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/minimal_opcua_test/share/ament_index\n'}
+[5.761708] (minimal_opcua_test) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/minimal_opcua_test/share/ament_index/resource_index\n'}
+[5.762312] (minimal_opcua_test) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/minimal_opcua_test/share/ament_index/resource_index/packages\n'}
+[5.762858] (minimal_opcua_test) StdoutLine: {'line': b'copying resource/minimal_opcua_test -> /home/mugugu/ros2_ws/install/minimal_opcua_test/share/ament_index/resource_index/packages\n'}
+[5.763727] (minimal_opcua_test) StdoutLine: {'line': b'copying package.xml -> /home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test\n'}
+[5.764334] (minimal_opcua_test) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.770019] (minimal_opcua_test) StdoutLine: {'line': b'Copying ../../build/minimal_opcua_test/minimal_opcua_test.egg-info to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test-0.0.0-py3.10.egg-info\n'}
+[5.774123] (minimal_opcua_test) StdoutLine: {'line': b'running install_scripts\n'}
+[5.810188] (turtlesim_catch_them_all) StdoutLine: {'line': b'Installing turtle_controller script to /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/turtlesim_catch_them_all\n'}
+[5.811197] (turtlesim_catch_them_all) StdoutLine: {'line': b'Installing turtle_spawner script to /home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/turtlesim_catch_them_all\n'}
+[5.811969] (turtlesim_catch_them_all) StdoutLine: {'line': b"writing list of installed files to '/home/mugugu/ros2_ws/build/turtlesim_catch_them_all/install.log'\n"}
+[5.847706] (-) TimerEvent: {}
+[5.872400] (my_cpp_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[5.876939] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_opcua_connect_only script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[5.878383] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_write_once_only script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[5.879245] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_write_onyl script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[5.880004] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_write_read script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[5.881162] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_write_read_pose script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[5.881973] (minimal_opcua_test) StdoutLine: {'line': b'Installing minimal_opcua_node script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[5.883092] (minimal_opcua_test) StdoutLine: {'line': b"writing list of installed files to '/home/mugugu/ros2_ws/build/minimal_opcua_test/install.log'\n"}
+[5.940763] (turtlesim_catch_them_all) CommandEnded: {'returncode': 0}
+[5.947921] (-) TimerEvent: {}
+[6.018636] (turtlesim_catch_them_all) JobEnded: {'identifier': 'turtlesim_catch_them_all', 'rc': 0}
+[6.025309] (minimal_opcua_test) CommandEnded: {'returncode': 0}
+[6.049033] (-) TimerEvent: {}
+[6.060806] (minimal_opcua_test) JobEnded: {'identifier': 'minimal_opcua_test', 'rc': 0}
+[6.149240] (-) TimerEvent: {}
+[6.250100] (-) TimerEvent: {}
+[6.271800] (my_robot_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.278759] (my_cpp_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[6.283070] (my_cpp_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[6.288087] (my_cpp_pkg) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.302881] (my_cpp_pkg) StdoutLine: {'line': b'-- Generating done\n'}
+[6.311878] (my_cpp_pkg) StdoutLine: {'line': b'-- Build files have been written to: /home/mugugu/ros2_ws/build/my_cpp_pkg\n'}
+[6.343640] (my_cpp_pkg) CommandEnded: {'returncode': 0}
+[6.346469] (my_cpp_pkg) JobProgress: {'identifier': 'my_cpp_pkg', 'progress': 'build'}
+[6.351842] (my_cpp_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mugugu/ros2_ws/build/my_cpp_pkg', '--', '-j8', '-l8'], 'cwd': '/home/mugugu/ros2_ws/build/my_cpp_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mugugu'), ('LC_TIME', 'sw_KE'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mugugu'), ('OLDPWD', '/home/mugugu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'sw_KE'), ('MANAGERPID', '1794'), ('SYSTEMD_EXEC_PID', '1956'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '7848'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mugugu'), ('JOURNAL_STREAM', '8:18570'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mugugu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926'), ('INVOCATION_ID', 'fd18e0b324de4b279fe602a3775c7f57'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'sw_KE'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'sw_KE'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WD2172'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'sw_KE'), ('TERMINATOR_UUID', 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'sw_KE'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'sw_KE'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mugugu/ros2_ws/build/my_cpp_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'sw_KE'), ('LC_PAPER', 'sw_KE'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.353976] (-) TimerEvent: {}
+[6.380844] (my_robot_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[6.390344] (my_robot_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[6.454208] (-) TimerEvent: {}
+[6.505146] (my_cpp_pkg) CommandEnded: {'returncode': 0}
+[6.507089] (my_robot_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[6.507652] (my_robot_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[6.508144] (my_robot_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[6.508607] (my_robot_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[6.509700] (my_cpp_pkg) JobProgress: {'identifier': 'my_cpp_pkg', 'progress': 'install'}
+[6.542598] (my_cpp_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/mugugu/ros2_ws/build/my_cpp_pkg'], 'cwd': '/home/mugugu/ros2_ws/build/my_cpp_pkg', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mugugu'), ('LC_TIME', 'sw_KE'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mugugu'), ('OLDPWD', '/home/mugugu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'sw_KE'), ('MANAGERPID', '1794'), ('SYSTEMD_EXEC_PID', '1956'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '7848'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mugugu'), ('JOURNAL_STREAM', '8:18570'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mugugu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926'), ('INVOCATION_ID', 'fd18e0b324de4b279fe602a3775c7f57'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'sw_KE'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'sw_KE'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WD2172'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'sw_KE'), ('TERMINATOR_UUID', 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'sw_KE'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'sw_KE'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mugugu/ros2_ws/build/my_cpp_pkg'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'sw_KE'), ('LC_PAPER', 'sw_KE'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[6.554364] (-) TimerEvent: {}
+[6.568631] (my_cpp_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.569462] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/my_cpp_pkg\n'}
+[6.570268] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/my_cpp_pkg\n'}
+[6.571131] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.sh\n'}
+[6.571911] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.dsv\n'}
+[6.572496] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.sh\n'}
+[6.573142] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.dsv\n'}
+[6.573716] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.bash\n'}
+[6.574083] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.sh\n'}
+[6.574588] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.zsh\n'}
+[6.575260] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.dsv\n'}
+[6.575701] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.dsv\n'}
+[6.576228] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/packages/my_cpp_pkg\n'}
+[6.576798] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig.cmake\n'}
+[6.577274] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig-version.cmake\n'}
+[6.577763] (my_cpp_pkg) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.xml\n'}
+[6.586299] (my_cpp_pkg) CommandEnded: {'returncode': 0}
+[6.601131] (my_robot_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[6.636718] (my_cpp_pkg) JobEnded: {'identifier': 'my_cpp_pkg', 'rc': 0}
+[6.654581] (-) TimerEvent: {}
+[6.755265] (-) TimerEvent: {}
+[6.758653] (my_robot_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.855452] (-) TimerEvent: {}
+[6.909377] (my_robot_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[6.955695] (-) TimerEvent: {}
+[6.956438] (my_robot_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/mugugu/ros2_ws/build/my_robot_interfaces\n'}
+[6.977965] (my_robot_interfaces) CommandEnded: {'returncode': 0}
+[6.980558] (my_robot_interfaces) JobProgress: {'identifier': 'my_robot_interfaces', 'progress': 'build'}
+[6.981808] (my_robot_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mugugu/ros2_ws/build/my_robot_interfaces', '--', '-j8', '-l8'], 'cwd': '/home/mugugu/ros2_ws/build/my_robot_interfaces', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mugugu'), ('LC_TIME', 'sw_KE'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mugugu'), ('OLDPWD', '/home/mugugu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'sw_KE'), ('MANAGERPID', '1794'), ('SYSTEMD_EXEC_PID', '1956'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '7848'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mugugu'), ('JOURNAL_STREAM', '8:18570'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mugugu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926'), ('INVOCATION_ID', 'fd18e0b324de4b279fe602a3775c7f57'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'sw_KE'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'sw_KE'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WD2172'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'sw_KE'), ('TERMINATOR_UUID', 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'sw_KE'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'sw_KE'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mugugu/ros2_ws/build/my_robot_interfaces'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'sw_KE'), ('LC_PAPER', 'sw_KE'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[7.055939] (-) TimerEvent: {}
+[7.133020] (my_robot_interfaces) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[7.156168] (-) TimerEvent: {}
+[7.169925] (my_robot_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[7.199499] (my_robot_interfaces) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_my_robot_interfaces\n'}
+[7.256357] (-) TimerEvent: {}
+[7.357188] (-) TimerEvent: {}
+[7.458014] (-) TimerEvent: {}
+[7.558769] (-) TimerEvent: {}
+[7.659426] (-) TimerEvent: {}
+[7.760130] (-) TimerEvent: {}
+[7.860816] (-) TimerEvent: {}
+[7.961538] (-) TimerEvent: {}
+[8.062223] (-) TimerEvent: {}
+[8.162905] (-) TimerEvent: {}
+[8.263620] (-) TimerEvent: {}
+[8.355615] (my_robot_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[8.358254] (my_robot_interfaces) StdoutLine: {'line': b'creating my_robot_interfaces.egg-info\n'}
+[8.359066] (my_robot_interfaces) StdoutLine: {'line': b'writing my_robot_interfaces.egg-info/PKG-INFO\n'}
+[8.359817] (my_robot_interfaces) StdoutLine: {'line': b'writing dependency_links to my_robot_interfaces.egg-info/dependency_links.txt\n'}
+[8.360566] (my_robot_interfaces) StdoutLine: {'line': b'writing top-level names to my_robot_interfaces.egg-info/top_level.txt\n'}
+[8.361502] (my_robot_interfaces) StdoutLine: {'line': b"writing manifest file 'my_robot_interfaces.egg-info/SOURCES.txt'\n"}
+[8.363819] (-) TimerEvent: {}
+[8.369880] (my_robot_interfaces) StdoutLine: {'line': b"reading manifest file 'my_robot_interfaces.egg-info/SOURCES.txt'\n"}
+[8.372194] (my_robot_interfaces) StdoutLine: {'line': b"writing manifest file 'my_robot_interfaces.egg-info/SOURCES.txt'\n"}
+[8.464091] (-) TimerEvent: {}
+[8.480101] (my_robot_interfaces) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_build_my_robot_interfaces_egg\n'}
+[8.564293] (-) TimerEvent: {}
+[8.664961] (-) TimerEvent: {}
+[8.765676] (-) TimerEvent: {}
+[8.866344] (-) TimerEvent: {}
+[8.967002] (-) TimerEvent: {}
+[9.067665] (-) TimerEvent: {}
+[9.168342] (-) TimerEvent: {}
+[9.269008] (-) TimerEvent: {}
+[9.369672] (-) TimerEvent: {}
+[9.472216] (-) TimerEvent: {}
+[9.573132] (-) TimerEvent: {}
+[9.674257] (-) TimerEvent: {}
+[9.698639] (my_robot_interfaces) StdoutLine: {'line': b'[  2%] Built target my_robot_interfaces__cpp\n'}
+[9.774477] (-) TimerEvent: {}
+[9.787422] (my_robot_interfaces) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[9.788522] (my_robot_interfaces) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[9.793189] (my_robot_interfaces) StdoutLine: {'line': b'[  7%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[9.874684] (-) TimerEvent: {}
+[9.943254] (my_robot_interfaces) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_robot_interfaces/msg/detail/led_state_array__functions.c.o\x1b[0m\n'}
+[9.945520] (my_robot_interfaces) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_robot_interfaces/msg/detail/hardware_status__functions.c.o\x1b[0m\n'}
+[9.946205] (my_robot_interfaces) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_robot_interfaces/srv/detail/compute_rectangle_area__functions.c.o\x1b[0m\n'}
+[9.957973] (my_robot_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_robot_interfaces/srv/detail/set_led__functions.c.o\x1b[0m\n'}
+[9.958802] (my_robot_interfaces) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_robot_interfaces/msg/detail/turtle__functions.c.o\x1b[0m\n'}
+[9.978201] (-) TimerEvent: {}
+[10.079368] (-) TimerEvent: {}
+[10.180552] (-) TimerEvent: {}
+[10.222489] (my_robot_interfaces) StdoutLine: {'line': b'[ 15%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/my_robot_interfaces/msg/detail/turtle_array__functions.c.o\x1b[0m\n'}
+[10.280771] (-) TimerEvent: {}
+[10.381440] (-) TimerEvent: {}
+[10.479684] (my_robot_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking C shared library libmy_robot_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[10.481610] (-) TimerEvent: {}
+[10.582391] (-) TimerEvent: {}
+[10.620422] (my_robot_interfaces) StdoutLine: {'line': b'[ 16%] Built target my_robot_interfaces__rosidl_generator_c\n'}
+[10.659331] (my_robot_interfaces) StdoutLine: {'line': b'[ 18%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[10.675404] (my_robot_interfaces) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[10.676384] (my_robot_interfaces) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[10.682583] (-) TimerEvent: {}
+[10.783610] (-) TimerEvent: {}
+[10.884429] (-) TimerEvent: {}
+[10.985265] (-) TimerEvent: {}
+[11.086099] (-) TimerEvent: {}
+[11.186923] (-) TimerEvent: {}
+[11.287787] (-) TimerEvent: {}
+[11.388618] (-) TimerEvent: {}
+[11.489469] (-) TimerEvent: {}
+[11.590271] (-) TimerEvent: {}
+[11.691083] (-) TimerEvent: {}
+[11.791882] (-) TimerEvent: {}
+[11.892741] (-) TimerEvent: {}
+[11.993568] (-) TimerEvent: {}
+[12.096207] (-) TimerEvent: {}
+[12.197127] (-) TimerEvent: {}
+[12.285577] (my_robot_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_robot_interfaces/msg/hardware_status__type_support.cpp.o\x1b[0m\n'}
+[12.297183] (my_robot_interfaces) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_robot_interfaces/srv/compute_rectangle_area__type_support.cpp.o\x1b[0m\n'}
+[12.297966] (-) TimerEvent: {}
+[12.324406] (my_robot_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_robot_interfaces/msg/led_state_array__type_support.cpp.o\x1b[0m\n'}
+[12.388181] (my_robot_interfaces) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_robot_interfaces/msg/detail/dds_fastrtps/hardware_status__type_support.cpp.o\x1b[0m\n'}
+[12.398188] (-) TimerEvent: {}
+[12.500190] (-) TimerEvent: {}
+[12.600987] (-) TimerEvent: {}
+[12.702078] (-) TimerEvent: {}
+[12.804174] (-) TimerEvent: {}
+[12.908455] (-) TimerEvent: {}
+[13.009372] (-) TimerEvent: {}
+[13.110349] (-) TimerEvent: {}
+[13.212590] (-) TimerEvent: {}
+[13.316832] (-) TimerEvent: {}
+[13.326569] (my_robot_interfaces) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_robot_interfaces/msg/hardware_status__type_support.cpp.o\x1b[0m\n'}
+[13.327623] (my_robot_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_robot_interfaces/msg/detail/hardware_status__type_support.cpp.o\x1b[0m\n'}
+[13.418267] (-) TimerEvent: {}
+[13.519436] (-) TimerEvent: {}
+[13.538244] (my_robot_interfaces) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_robot_interfaces/srv/compute_rectangle_area__type_support.cpp.o\x1b[0m\n'}
+[13.619653] (-) TimerEvent: {}
+[13.720588] (-) TimerEvent: {}
+[13.732926] (my_robot_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_robot_interfaces/msg/led_state_array__type_support.cpp.o\x1b[0m\n'}
+[13.821226] (-) TimerEvent: {}
+[13.873694] (my_robot_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_robot_interfaces/msg/detail/hardware_status__type_support_c.cpp.o\x1b[0m\n'}
+[13.911336] (my_robot_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_robot_interfaces/srv/set_led__type_support.cpp.o\x1b[0m\n'}
+[13.921460] (-) TimerEvent: {}
+[14.026258] (-) TimerEvent: {}
+[14.127533] (my_robot_interfaces) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_robot_interfaces/msg/turtle__type_support.cpp.o\x1b[0m\n'}
+[14.128584] (-) TimerEvent: {}
+[14.233847] (-) TimerEvent: {}
+[14.327345] (my_robot_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/my_robot_interfaces/msg/turtle_array__type_support.cpp.o\x1b[0m\n'}
+[14.334104] (-) TimerEvent: {}
+[14.405478] (my_robot_interfaces) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_robot_interfaces/srv/detail/compute_rectangle_area__type_support_c.cpp.o\x1b[0m\n'}
+[14.434308] (-) TimerEvent: {}
+[14.479836] (my_robot_interfaces) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_robot_interfaces/msg/detail/led_state_array__type_support_c.cpp.o\x1b[0m\n'}
+[14.509621] (my_robot_interfaces) StdoutLine: {'line': b'[ 42%] \x1b[32m\x1b[1mLinking CXX shared library libmy_robot_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[14.534522] (-) TimerEvent: {}
+[14.562483] (my_robot_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_robot_interfaces/srv/set_led__type_support.cpp.o\x1b[0m\n'}
+[14.634755] (-) TimerEvent: {}
+[14.655844] (my_robot_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_robot_interfaces/msg/detail/hardware_status__type_support.c.o\x1b[0m\n'}
+[14.734969] (-) TimerEvent: {}
+[14.803564] (my_robot_interfaces) StdoutLine: {'line': b'[ 45%] Built target my_robot_interfaces__rosidl_typesupport_c\n'}
+[14.836340] (-) TimerEvent: {}
+[14.850284] (my_robot_interfaces) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_robot_interfaces/srv/detail/compute_rectangle_area__type_support.cpp.o\x1b[0m\n'}
+[14.851155] (my_robot_interfaces) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_robot_interfaces/srv/detail/compute_rectangle_area__type_support.c.o\x1b[0m\n'}
+[14.941790] (-) TimerEvent: {}
+[15.043694] (-) TimerEvent: {}
+[15.056747] (my_robot_interfaces) StdoutLine: {'line': b'[ 49%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_robot_interfaces/msg/detail/led_state_array__type_support.c.o\x1b[0m\n'}
+[15.146232] (-) TimerEvent: {}
+[15.247200] (-) TimerEvent: {}
+[15.270342] (my_robot_interfaces) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_robot_interfaces/srv/detail/set_led__type_support.c.o\x1b[0m\n'}
+[15.350266] (-) TimerEvent: {}
+[15.451616] (-) TimerEvent: {}
+[15.494573] (my_robot_interfaces) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_robot_interfaces/srv/detail/dds_fastrtps/compute_rectangle_area__type_support.cpp.o\x1b[0m\n'}
+[15.510536] (my_robot_interfaces) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_robot_interfaces/msg/detail/turtle__type_support.c.o\x1b[0m\n'}
+[15.551868] (-) TimerEvent: {}
+[15.655481] (-) TimerEvent: {}
+[15.721616] (my_robot_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/my_robot_interfaces/msg/detail/turtle_array__type_support.c.o\x1b[0m\n'}
+[15.755723] (-) TimerEvent: {}
+[15.859237] (-) TimerEvent: {}
+[15.960197] (-) TimerEvent: {}
+[15.967288] (my_robot_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking C shared library libmy_robot_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[16.060439] (-) TimerEvent: {}
+[16.161512] (-) TimerEvent: {}
+[16.202279] (my_robot_interfaces) StdoutLine: {'line': b'[ 56%] Built target my_robot_interfaces__rosidl_typesupport_introspection_c\n'}
+[16.262254] (-) TimerEvent: {}
+[16.266569] (my_robot_interfaces) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_robot_interfaces/srv/detail/set_led__type_support_c.cpp.o\x1b[0m\n'}
+[16.362696] (-) TimerEvent: {}
+[16.465759] (-) TimerEvent: {}
+[16.568300] (-) TimerEvent: {}
+[16.614859] (my_robot_interfaces) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_robot_interfaces/msg/turtle__type_support.cpp.o\x1b[0m\n'}
+[16.668571] (-) TimerEvent: {}
+[16.693851] (my_robot_interfaces) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_robot_interfaces/msg/detail/led_state_array__type_support.cpp.o\x1b[0m\n'}
+[16.718268] (my_robot_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_robot_interfaces/msg/detail/dds_fastrtps/led_state_array__type_support.cpp.o\x1b[0m\n'}
+[16.768819] (-) TimerEvent: {}
+[16.869956] (-) TimerEvent: {}
+[16.972470] (-) TimerEvent: {}
+[17.076234] (-) TimerEvent: {}
+[17.099417] (my_robot_interfaces) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_robot_interfaces/srv/detail/dds_fastrtps/set_led__type_support.cpp.o\x1b[0m\n'}
+[17.176873] (-) TimerEvent: {}
+[17.281260] (-) TimerEvent: {}
+[17.382365] (-) TimerEvent: {}
+[17.394017] (my_robot_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/my_robot_interfaces/msg/turtle_array__type_support.cpp.o\x1b[0m\n'}
+[17.487299] (-) TimerEvent: {}
+[17.588426] (-) TimerEvent: {}
+[17.689403] (-) TimerEvent: {}
+[17.794277] (-) TimerEvent: {}
+[17.895269] (-) TimerEvent: {}
+[17.996273] (-) TimerEvent: {}
+[18.101260] (-) TimerEvent: {}
+[18.202442] (-) TimerEvent: {}
+[18.252405] (my_robot_interfaces) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_robot_interfaces/msg/detail/turtle__type_support_c.cpp.o\x1b[0m\n'}
+[18.307232] (-) TimerEvent: {}
+[18.408219] (-) TimerEvent: {}
+[18.509508] (-) TimerEvent: {}
+[18.613821] (-) TimerEvent: {}
+[18.715417] (-) TimerEvent: {}
+[18.818848] (-) TimerEvent: {}
+[18.840279] (my_robot_interfaces) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/my_robot_interfaces/msg/detail/turtle_array__type_support_c.cpp.o\x1b[0m\n'}
+[18.921554] (-) TimerEvent: {}
+[18.964604] (my_robot_interfaces) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_robot_interfaces/msg/detail/dds_fastrtps/turtle__type_support.cpp.o\x1b[0m\n'}
+[19.022259] (-) TimerEvent: {}
+[19.124221] (-) TimerEvent: {}
+[19.226226] (-) TimerEvent: {}
+[19.330230] (-) TimerEvent: {}
+[19.431180] (-) TimerEvent: {}
+[19.442153] (my_robot_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_robot_interfaces/srv/detail/set_led__type_support.cpp.o\x1b[0m\n'}
+[19.531586] (-) TimerEvent: {}
+[19.636739] (-) TimerEvent: {}
+[19.683783] (my_robot_interfaces) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library libmy_robot_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[19.736948] (-) TimerEvent: {}
+[19.841230] (-) TimerEvent: {}
+[19.942248] (-) TimerEvent: {}
+[19.947479] (my_robot_interfaces) StdoutLine: {'line': b'[ 71%] Built target my_robot_interfaces__rosidl_typesupport_cpp\n'}
+[20.002384] (my_robot_interfaces) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_robot_interfaces/msg/detail/turtle__type_support.cpp.o\x1b[0m\n'}
+[20.042500] (-) TimerEvent: {}
+[20.146647] (-) TimerEvent: {}
+[20.247854] (-) TimerEvent: {}
+[20.352237] (-) TimerEvent: {}
+[20.453706] (-) TimerEvent: {}
+[20.488637] (my_robot_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/my_robot_interfaces/msg/detail/turtle_array__type_support.cpp.o\x1b[0m\n'}
+[20.490902] (my_robot_interfaces) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/my_robot_interfaces/msg/detail/dds_fastrtps/turtle_array__type_support.cpp.o\x1b[0m\n'}
+[20.557226] (-) TimerEvent: {}
+[20.658172] (-) TimerEvent: {}
+[20.759166] (-) TimerEvent: {}
+[20.861280] (-) TimerEvent: {}
+[20.962201] (-) TimerEvent: {}
+[21.063119] (-) TimerEvent: {}
+[21.163985] (-) TimerEvent: {}
+[21.178313] (my_robot_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32m\x1b[1mLinking CXX shared library libmy_robot_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[21.264257] (-) TimerEvent: {}
+[21.365200] (-) TimerEvent: {}
+[21.466336] (-) TimerEvent: {}
+[21.567933] (-) TimerEvent: {}
+[21.576575] (my_robot_interfaces) StdoutLine: {'line': b'[ 77%] Built target my_robot_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[21.668224] (-) TimerEvent: {}
+[21.769039] (-) TimerEvent: {}
+[21.870004] (-) TimerEvent: {}
+[21.971195] (-) TimerEvent: {}
+[22.072265] (-) TimerEvent: {}
+[22.173255] (-) TimerEvent: {}
+[22.274167] (-) TimerEvent: {}
+[22.374876] (-) TimerEvent: {}
+[22.475624] (-) TimerEvent: {}
+[22.576305] (-) TimerEvent: {}
+[22.677006] (-) TimerEvent: {}
+[22.777734] (-) TimerEvent: {}
+[22.878426] (-) TimerEvent: {}
+[22.979147] (-) TimerEvent: {}
+[22.999112] (my_robot_interfaces) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking CXX shared library libmy_robot_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[23.079374] (-) TimerEvent: {}
+[23.102454] (my_robot_interfaces) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX shared library libmy_robot_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[23.179663] (-) TimerEvent: {}
+[23.280596] (-) TimerEvent: {}
+[23.368117] (my_robot_interfaces) StdoutLine: {'line': b'[ 80%] Built target my_robot_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[23.380838] (-) TimerEvent: {}
+[23.481686] (-) TimerEvent: {}
+[23.515890] (my_robot_interfaces) StdoutLine: {'line': b'[ 80%] Built target my_robot_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[23.581927] (-) TimerEvent: {}
+[23.594385] (my_robot_interfaces) StdoutLine: {'line': b'[ 80%] Built target my_robot_interfaces\n'}
+[23.672988] (my_robot_interfaces) StdoutLine: {'line': b'[ 81%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[23.682173] (-) TimerEvent: {}
+[23.782884] (-) TimerEvent: {}
+[23.883621] (-) TimerEvent: {}
+[23.984322] (-) TimerEvent: {}
+[24.084982] (-) TimerEvent: {}
+[24.185639] (-) TimerEvent: {}
+[24.286306] (-) TimerEvent: {}
+[24.387000] (-) TimerEvent: {}
+[24.487721] (-) TimerEvent: {}
+[24.588369] (-) TimerEvent: {}
+[24.689041] (-) TimerEvent: {}
+[24.789734] (-) TimerEvent: {}
+[24.890374] (-) TimerEvent: {}
+[24.991073] (-) TimerEvent: {}
+[25.091750] (-) TimerEvent: {}
+[25.192420] (-) TimerEvent: {}
+[25.293125] (-) TimerEvent: {}
+[25.393823] (-) TimerEvent: {}
+[25.494505] (-) TimerEvent: {}
+[25.595184] (-) TimerEvent: {}
+[25.695853] (-) TimerEvent: {}
+[25.796596] (-) TimerEvent: {}
+[25.897235] (-) TimerEvent: {}
+[25.997923] (-) TimerEvent: {}
+[26.098624] (-) TimerEvent: {}
+[26.199243] (-) TimerEvent: {}
+[26.299906] (-) TimerEvent: {}
+[26.400605] (-) TimerEvent: {}
+[26.501286] (-) TimerEvent: {}
+[26.601960] (-) TimerEvent: {}
+[26.702746] (-) TimerEvent: {}
+[26.803437] (-) TimerEvent: {}
+[26.904175] (-) TimerEvent: {}
+[27.004846] (-) TimerEvent: {}
+[27.105545] (-) TimerEvent: {}
+[27.206241] (-) TimerEvent: {}
+[27.306943] (-) TimerEvent: {}
+[27.407970] (-) TimerEvent: {}
+[27.424967] (my_robot_interfaces) StdoutLine: {'line': b'[ 81%] Built target my_robot_interfaces__py\n'}
+[27.505222] (my_robot_interfaces) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/my_robot_interfaces/msg/_led_state_array_s.c.o\x1b[0m\n'}
+[27.507586] (my_robot_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/my_robot_interfaces/msg/_turtle_s.c.o\x1b[0m\n'}
+[27.508296] (-) TimerEvent: {}
+[27.511961] (my_robot_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/my_robot_interfaces/msg/_hardware_status_s.c.o\x1b[0m\n'}
+[27.512781] (my_robot_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/my_robot_interfaces/srv/_compute_rectangle_area_s.c.o\x1b[0m\n'}
+[27.515849] (my_robot_interfaces) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/my_robot_interfaces/srv/_set_led_s.c.o\x1b[0m\n'}
+[27.517323] (my_robot_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/my_robot_interfaces/msg/_turtle_array_s.c.o\x1b[0m\n'}
+[27.608521] (-) TimerEvent: {}
+[27.709338] (-) TimerEvent: {}
+[27.810226] (-) TimerEvent: {}
+[27.911140] (-) TimerEvent: {}
+[28.012256] (-) TimerEvent: {}
+[28.113131] (-) TimerEvent: {}
+[28.166963] (my_robot_interfaces) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_robot_interfaces/libmy_robot_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[28.213266] (-) TimerEvent: {}
+[28.313987] (-) TimerEvent: {}
+[28.324117] (my_robot_interfaces) StdoutLine: {'line': b'[ 91%] Built target my_robot_interfaces__rosidl_generator_py\n'}
+[28.395206] (my_robot_interfaces) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[28.396143] (my_robot_interfaces) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[28.396902] (my_robot_interfaces) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object CMakeFiles/my_robot_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[28.414216] (-) TimerEvent: {}
+[28.515089] (-) TimerEvent: {}
+[28.615934] (-) TimerEvent: {}
+[28.716846] (-) TimerEvent: {}
+[28.817736] (-) TimerEvent: {}
+[28.874009] (my_robot_interfaces) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[28.888737] (my_robot_interfaces) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[28.891686] (my_robot_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[28.917942] (-) TimerEvent: {}
+[28.999108] (my_robot_interfaces) StdoutLine: {'line': b'[100%] Built target my_robot_interfaces__rosidl_typesupport_c__pyext\n'}
+[29.017147] (my_robot_interfaces) StdoutLine: {'line': b'[100%] Built target my_robot_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[29.018035] (-) TimerEvent: {}
+[29.018566] (my_robot_interfaces) StdoutLine: {'line': b'[100%] Built target my_robot_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[29.060018] (my_robot_interfaces) CommandEnded: {'returncode': 0}
+[29.063581] (my_robot_interfaces) JobProgress: {'identifier': 'my_robot_interfaces', 'progress': 'install'}
+[29.066836] (my_robot_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/mugugu/ros2_ws/build/my_robot_interfaces'], 'cwd': '/home/mugugu/ros2_ws/build/my_robot_interfaces', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mugugu'), ('LC_TIME', 'sw_KE'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mugugu'), ('OLDPWD', '/home/mugugu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'sw_KE'), ('MANAGERPID', '1794'), ('SYSTEMD_EXEC_PID', '1956'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '7848'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mugugu'), ('JOURNAL_STREAM', '8:18570'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mugugu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926'), ('INVOCATION_ID', 'fd18e0b324de4b279fe602a3775c7f57'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'sw_KE'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'sw_KE'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WD2172'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'sw_KE'), ('TERMINATOR_UUID', 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'sw_KE'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'sw_KE'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mugugu/ros2_ws/build/my_robot_interfaces'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'sw_KE'), ('LC_PAPER', 'sw_KE'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[29.100920] (my_robot_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[29.101778] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/ament_index/resource_index/rosidl_interfaces/my_robot_interfaces\n'}
+[29.102821] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces\n'}
+[29.103764] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv\n'}
+[29.104642] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/compute_rectangle_area.h\n'}
+[29.105132] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail\n'}
+[29.105849] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__struct.h\n'}
+[29.106344] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__type_support.h\n'}
+[29.106703] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__struct.h\n'}
+[29.107069] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__functions.c\n'}
+[29.107860] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__type_support.h\n'}
+[29.108363] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__functions.c\n'}
+[29.108691] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__functions.h\n'}
+[29.108972] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__functions.h\n'}
+[29.109328] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/set_led.h\n'}
+[29.109801] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg\n'}
+[29.110469] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/turtle.h\n'}
+[29.110973] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/led_state_array.h\n'}
+[29.111363] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/turtle_array.h\n'}
+[29.111821] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/hardware_status.h\n'}
+[29.112154] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[29.112475] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail\n'}
+[29.112747] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__functions.c\n'}
+[29.113358] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__functions.c\n'}
+[29.113703] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__type_support.h\n'}
+[29.113967] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__type_support.h\n'}
+[29.114307] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__type_support.h\n'}
+[29.114585] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__struct.h\n'}
+[29.115035] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__functions.c\n'}
+[29.115379] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__struct.h\n'}
+[29.115649] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__struct.h\n'}
+[29.115909] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__functions.h\n'}
+[29.116249] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__struct.h\n'}
+[29.116691] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__functions.h\n'}
+[29.116963] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__type_support.h\n'}
+[29.117439] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__functions.c\n'}
+[29.117705] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__functions.h\n'}
+[29.117987] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__functions.h\n'}
+[29.118385] (-) TimerEvent: {}
+[29.118729] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/library_path.sh\n'}
+[29.119015] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/library_path.dsv\n'}
+[29.119395] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_generator_c.so\n'}
+[29.119792] (my_robot_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_generator_c.so" to ""\n'}
+[29.120259] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces\n'}
+[29.120569] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv\n'}
+[29.120846] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail\n'}
+[29.121238] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__rosidl_typesupport_fastrtps_c.h\n'}
+[29.121537] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__rosidl_typesupport_fastrtps_c.h\n'}
+[29.121805] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg\n'}
+[29.122098] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[29.122572] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail\n'}
+[29.122851] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__rosidl_typesupport_fastrtps_c.h\n'}
+[29.123231] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__rosidl_typesupport_fastrtps_c.h\n'}
+[29.123588] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__rosidl_typesupport_fastrtps_c.h\n'}
+[29.123841] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_fastrtps_c.h\n'}
+[29.124127] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[29.124520] (my_robot_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[29.124918] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces\n'}
+[29.125347] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv\n'}
+[29.125629] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail\n'}
+[29.125895] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__rosidl_typesupport_introspection_c.h\n'}
+[29.126366] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__type_support.c\n'}
+[29.126652] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__type_support.c\n'}
+[29.126920] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__rosidl_typesupport_introspection_c.h\n'}
+[29.127362] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg\n'}
+[29.127629] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[29.127896] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail\n'}
+[29.128324] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__type_support.c\n'}
+[29.128600] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__type_support.c\n'}
+[29.128955] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__rosidl_typesupport_introspection_c.h\n'}
+[29.129359] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__type_support.c\n'}
+[29.129641] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_introspection_c.h\n'}
+[29.129905] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__type_support.c\n'}
+[29.130314] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__rosidl_typesupport_introspection_c.h\n'}
+[29.130657] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__rosidl_typesupport_introspection_c.h\n'}
+[29.130908] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[29.131441] (my_robot_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[29.131823] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_c.so\n'}
+[29.132708] (my_robot_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[29.133166] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces\n'}
+[29.133598] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv\n'}
+[29.133876] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail\n'}
+[29.134277] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__builder.hpp\n'}
+[29.134628] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__type_support.hpp\n'}
+[29.134891] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__type_support.hpp\n'}
+[29.135289] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__traits.hpp\n'}
+[29.135573] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__builder.hpp\n'}
+[29.135838] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__struct.hpp\n'}
+[29.136280] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__traits.hpp\n'}
+[29.136727] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__struct.hpp\n'}
+[29.137127] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/compute_rectangle_area.hpp\n'}
+[29.137580] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/set_led.hpp\n'}
+[29.137854] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg\n'}
+[29.138245] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/turtle.hpp\n'}
+[29.138594] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/turtle_array.hpp\n'}
+[29.138853] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[29.139206] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/led_state_array.hpp\n'}
+[29.139586] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/hardware_status.hpp\n'}
+[29.139971] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail\n'}
+[29.140373] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__struct.hpp\n'}
+[29.140659] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__builder.hpp\n'}
+[29.140926] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__traits.hpp\n'}
+[29.141337] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__traits.hpp\n'}
+[29.141691] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__struct.hpp\n'}
+[29.141961] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__type_support.hpp\n'}
+[29.142409] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__builder.hpp\n'}
+[29.142677] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__traits.hpp\n'}
+[29.142941] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__builder.hpp\n'}
+[29.143350] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__type_support.hpp\n'}
+[29.143678] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__struct.hpp\n'}
+[29.143996] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__type_support.hpp\n'}
+[29.144406] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__traits.hpp\n'}
+[29.144690] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__builder.hpp\n'}
+[29.145113] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__struct.hpp\n'}
+[29.145417] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__type_support.hpp\n'}
+[29.145821] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces\n'}
+[29.146192] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv\n'}
+[29.146558] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail\n'}
+[29.146879] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/dds_fastrtps\n'}
+[29.147218] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[29.147541] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[29.147954] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg\n'}
+[29.148480] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[29.148758] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail\n'}
+[29.149020] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/dds_fastrtps\n'}
+[29.149425] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[29.149714] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[29.149984] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[29.150396] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[29.150675] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[29.151125] (my_robot_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[29.151570] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces\n'}
+[29.151894] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv\n'}
+[29.152202] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail\n'}
+[29.152499] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__rosidl_typesupport_introspection_cpp.hpp\n'}
+[29.152896] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__rosidl_typesupport_introspection_cpp.hpp\n'}
+[29.153377] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/compute_rectangle_area__type_support.cpp\n'}
+[29.153860] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/srv/detail/set_led__type_support.cpp\n'}
+[29.154255] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg\n'}
+[29.154607] (my_robot_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail\n'}
+[29.154877] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__type_support.cpp\n'}
+[29.155277] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__rosidl_typesupport_introspection_cpp.hpp\n'}
+[29.155621] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__type_support.cpp\n'}
+[29.155876] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/hardware_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[29.156243] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[29.156589] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/turtle__type_support.cpp\n'}
+[29.156856] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[29.157211] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/include/my_robot_interfaces/my_robot_interfaces/msg/detail/led_state_array__type_support.cpp\n'}
+[29.157559] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[29.158590] (my_robot_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[29.158975] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_cpp.so\n'}
+[29.159915] (my_robot_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[29.160317] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/pythonpath.sh\n'}
+[29.160659] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/pythonpath.dsv\n'}
+[29.161273] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces-0.0.0-py3.10.egg-info\n'}
+[29.161905] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[29.162549] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[29.162978] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[29.163917] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[29.164399] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces\n'}
+[29.164693] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv\n'}
+[29.164959] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/_compute_rectangle_area.py\n'}
+[29.165429] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/__init__.py\n'}
+[29.165716] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/_set_led.py\n'}
+[29.166132] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/_compute_rectangle_area_s.c\n'}
+[29.166541] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/_set_led_s.c\n'}
+[29.166792] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/__init__.py\n'}
+[29.167080] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[29.167466] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[29.167777] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[29.168029] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg\n'}
+[29.168478] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/__init__.py\n'}
+[29.168845] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_turtle.py\n'}
+[29.169388] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_turtle_s.c\n'}
+[29.169678] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_hardware_status_s.c\n'}
+[29.170178] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_turtle_array_s.c\n'}
+[29.170626] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_turtle_array.py\n'}
+[29.170983] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_led_state_array_s.c\n'}
+[29.171402] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_led_state_array.py\n'}
+[29.171687] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_hardware_status.py\n'}
+[29.172102] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[29.172410] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[29.172784] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/libmy_robot_interfaces__rosidl_generator_py.so\n'}
+[29.173164] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[29.218622] (-) TimerEvent: {}
+[29.319309] (-) TimerEvent: {}
+[29.348871] (my_robot_interfaces) StdoutLine: {'line': b"Listing '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces'...\n"}
+[29.349479] (my_robot_interfaces) StdoutLine: {'line': b"Compiling '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/__init__.py'...\n"}
+[29.350041] (my_robot_interfaces) StdoutLine: {'line': b"Listing '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg'...\n"}
+[29.350372] (my_robot_interfaces) StdoutLine: {'line': b"Compiling '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/__init__.py'...\n"}
+[29.350634] (my_robot_interfaces) StdoutLine: {'line': b"Compiling '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_hardware_status.py'...\n"}
+[29.350920] (my_robot_interfaces) StdoutLine: {'line': b"Compiling '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_led_state_array.py'...\n"}
+[29.351211] (my_robot_interfaces) StdoutLine: {'line': b"Compiling '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_turtle.py'...\n"}
+[29.351472] (my_robot_interfaces) StdoutLine: {'line': b"Compiling '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/msg/_turtle_array.py'...\n"}
+[29.351719] (my_robot_interfaces) StdoutLine: {'line': b"Listing '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv'...\n"}
+[29.352133] (my_robot_interfaces) StdoutLine: {'line': b"Compiling '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/__init__.py'...\n"}
+[29.352445] (my_robot_interfaces) StdoutLine: {'line': b"Compiling '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/_compute_rectangle_area.py'...\n"}
+[29.352705] (my_robot_interfaces) StdoutLine: {'line': b"Compiling '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/srv/_set_led.py'...\n"}
+[29.371034] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[29.373168] (my_robot_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[29.374453] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[29.376462] (my_robot_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[29.377713] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[29.379732] (my_robot_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages/my_robot_interfaces/my_robot_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[29.380582] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_generator_py.so\n'}
+[29.382344] (my_robot_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/libmy_robot_interfaces__rosidl_generator_py.so" to ""\n'}
+[29.383138] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/msg/HardwareStatus.idl\n'}
+[29.384084] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/ComputeRectangleArea.idl\n'}
+[29.384878] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/msg/LedStateArray.idl\n'}
+[29.385862] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/SetLed.idl\n'}
+[29.386714] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/msg/Turtle.idl\n'}
+[29.387686] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/msg/TurtleArray.idl\n'}
+[29.388391] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/msg/HardwareStatus.msg\n'}
+[29.389098] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/ComputeRectangleArea.srv\n'}
+[29.389919] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/ComputeRectangleArea_Request.msg\n'}
+[29.390872] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/ComputeRectangleArea_Response.msg\n'}
+[29.391711] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/msg/LedStateArray.msg\n'}
+[29.392273] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/SetLed.srv\n'}
+[29.392907] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/SetLed_Request.msg\n'}
+[29.393594] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/srv/SetLed_Response.msg\n'}
+[29.394145] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/msg/Turtle.msg\n'}
+[29.394678] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/msg/TurtleArray.msg\n'}
+[29.395095] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/ament_index/resource_index/package_run_dependencies/my_robot_interfaces\n'}
+[29.395641] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/ament_index/resource_index/parent_prefix_path/my_robot_interfaces\n'}
+[29.396123] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/ament_prefix_path.sh\n'}
+[29.396697] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/ament_prefix_path.dsv\n'}
+[29.397338] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/path.sh\n'}
+[29.398204] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/environment/path.dsv\n'}
+[29.398846] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/local_setup.bash\n'}
+[29.399520] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/local_setup.sh\n'}
+[29.400096] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/local_setup.zsh\n'}
+[29.400752] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/local_setup.dsv\n'}
+[29.401299] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.dsv\n'}
+[29.401801] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/ament_index/resource_index/packages/my_robot_interfaces\n'}
+[29.402269] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_generator_cExport.cmake\n'}
+[29.402804] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[29.403463] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[29.404032] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[29.404820] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[29.405559] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[29.406022] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[29.406627] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[29.407237] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_generator_cppExport.cmake\n'}
+[29.407902] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[29.408510] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[29.408990] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[29.409417] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[29.409827] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[29.410330] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[29.410890] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_generator_pyExport.cmake\n'}
+[29.411563] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/export_my_robot_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[29.412146] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[29.412681] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[29.413374] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[29.414122] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[29.414556] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[29.415316] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[29.415696] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[29.416190] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfacesConfig.cmake\n'}
+[29.416530] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/cmake/my_robot_interfacesConfig-version.cmake\n'}
+[29.416948] (my_robot_interfaces) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.xml\n'}
+[29.419448] (-) TimerEvent: {}
+[29.426239] (my_robot_interfaces) CommandEnded: {'returncode': 0}
+[29.490937] (my_robot_interfaces) JobEnded: {'identifier': 'my_robot_interfaces', 'rc': 0}
+[29.495675] (my_py_pkg) JobStarted: {'identifier': 'my_py_pkg'}
+[29.519685] (-) TimerEvent: {}
+[29.620369] (-) TimerEvent: {}
+[29.721067] (-) TimerEvent: {}
+[29.821730] (-) TimerEvent: {}
+[29.922416] (-) TimerEvent: {}
+[30.023093] (-) TimerEvent: {}
+[30.123756] (-) TimerEvent: {}
+[30.224455] (-) TimerEvent: {}
+[30.325138] (-) TimerEvent: {}
+[30.425794] (-) TimerEvent: {}
+[30.526504] (-) TimerEvent: {}
+[30.627257] (-) TimerEvent: {}
+[30.728018] (-) TimerEvent: {}
+[30.828750] (-) TimerEvent: {}
+[30.929471] (-) TimerEvent: {}
+[31.030160] (-) TimerEvent: {}
+[31.130825] (-) TimerEvent: {}
+[31.231541] (-) TimerEvent: {}
+[31.332213] (-) TimerEvent: {}
+[31.432864] (-) TimerEvent: {}
+[31.533571] (-) TimerEvent: {}
+[31.634231] (-) TimerEvent: {}
+[31.734895] (-) TimerEvent: {}
+[31.835632] (-) TimerEvent: {}
+[31.938210] (-) TimerEvent: {}
+[32.039139] (-) TimerEvent: {}
+[32.139842] (-) TimerEvent: {}
+[32.240568] (-) TimerEvent: {}
+[32.341426] (-) TimerEvent: {}
+[32.441225] (my_py_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/my_py_pkg', 'build', '--build-base', '/home/mugugu/ros2_ws/build/my_py_pkg/build', 'install', '--record', '/home/mugugu/ros2_ws/build/my_py_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/mugugu/ros2_ws/src/my_py_pkg', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'mugugu', 'LC_TIME': 'sw_KE', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/mugugu', 'OLDPWD': '/home/mugugu', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'LC_MONETARY': 'sw_KE', 'MANAGERPID': '1794', 'SYSTEMD_EXEC_PID': '1956', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7848', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'mugugu', 'JOURNAL_STREAM': '8:18570', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'mugugu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926', 'INVOCATION_ID': 'fd18e0b324de4b279fe602a3775c7f57', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'sw_KE', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'IBUS_DISABLE_SNOOPER': '1', 'LC_TELEPHONE': 'sw_KE', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WD2172', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'sw_KE', 'TERMINATOR_UUID': 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'sw_KE', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'sw_KE', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/mugugu/ros2_ws/build/my_py_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/mugugu/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'sw_KE', 'LC_PAPER': 'sw_KE', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/mugugu/ros2_ws/install/my_robot_interfaces'}, 'shell': False}
+[32.447159] (-) TimerEvent: {}
+[32.547850] (-) TimerEvent: {}
+[32.648562] (-) TimerEvent: {}
+[32.749238] (-) TimerEvent: {}
+[32.849909] (-) TimerEvent: {}
+[32.950608] (-) TimerEvent: {}
+[33.051306] (-) TimerEvent: {}
+[33.152012] (-) TimerEvent: {}
+[33.252724] (-) TimerEvent: {}
+[33.353361] (-) TimerEvent: {}
+[33.454019] (-) TimerEvent: {}
+[33.554700] (-) TimerEvent: {}
+[33.583393] (my_py_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[33.586851] (my_py_pkg) StdoutLine: {'line': b'creating ../../build/my_py_pkg/my_py_pkg.egg-info\n'}
+[33.587579] (my_py_pkg) StdoutLine: {'line': b'writing ../../build/my_py_pkg/my_py_pkg.egg-info/PKG-INFO\n'}
+[33.588439] (my_py_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/my_py_pkg/my_py_pkg.egg-info/dependency_links.txt\n'}
+[33.589327] (my_py_pkg) StdoutLine: {'line': b'writing entry points to ../../build/my_py_pkg/my_py_pkg.egg-info/entry_points.txt\n'}
+[33.590171] (my_py_pkg) StdoutLine: {'line': b'writing requirements to ../../build/my_py_pkg/my_py_pkg.egg-info/requires.txt\n'}
+[33.590533] (my_py_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/my_py_pkg/my_py_pkg.egg-info/top_level.txt\n'}
+[33.591151] (my_py_pkg) StdoutLine: {'line': b"writing manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'\n"}
+[33.598829] (my_py_pkg) StdoutLine: {'line': b"reading manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'\n"}
+[33.602153] (my_py_pkg) StdoutLine: {'line': b"writing manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'\n"}
+[33.602916] (my_py_pkg) StdoutLine: {'line': b'running build\n'}
+[33.603270] (my_py_pkg) StdoutLine: {'line': b'running build_py\n'}
+[33.603724] (my_py_pkg) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/build/my_py_pkg/build\n'}
+[33.604381] (my_py_pkg) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/build/my_py_pkg/build/lib\n'}
+[33.604724] (my_py_pkg) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.604985] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/battery.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.605505] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/plc_laptop_read.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.606205] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/led_panel.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.607177] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/plccomm2.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.608083] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/number_publisher.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.608988] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/__init__.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.609589] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/readdata.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.610076] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/hw_status_publisher.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.610828] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/add_two_ints_server.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.611506] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/summernode.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.612531] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/plc_laptop_rd_wr.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.613639] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/plc_laptop_rd_wr_chat.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.614657] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/plc_laptop_read_chat.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.615773] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/code_template.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.616720] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/my_first_node.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.617759] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/add_two_ints_client_no_oop.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.618786] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/robots_news_station.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.619669] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/smartphone.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.620581] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/plccomm.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.621497] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/compute_area.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.622499] (my_py_pkg) StdoutLine: {'line': b'copying my_py_pkg/add_two_ints_client.py -> /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg\n'}
+[33.624645] (my_py_pkg) StdoutLine: {'line': b'running install\n'}
+[33.626273] (my_py_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[33.629526] (my_py_pkg) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.630345] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/battery.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.631226] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/plc_laptop_read.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.631809] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/led_panel.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.632583] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/plccomm2.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.633147] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/number_publisher.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.634032] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/__init__.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.634929] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/readdata.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.635664] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/hw_status_publisher.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.636247] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/add_two_ints_server.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.636977] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/summernode.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.637728] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/plc_laptop_rd_wr.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.638435] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/plc_laptop_rd_wr_chat.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.639219] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/plc_laptop_read_chat.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.639773] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/code_template.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.640509] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/my_first_node.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.641077] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/add_two_ints_client_no_oop.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.641807] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/robots_news_station.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.642376] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/smartphone.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.643080] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/plccomm.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.643627] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/compute_area.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.644178] (my_py_pkg) StdoutLine: {'line': b'copying /home/mugugu/ros2_ws/build/my_py_pkg/build/lib/my_py_pkg/add_two_ints_client.py -> /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg\n'}
+[33.645278] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/battery.py to battery.cpython-310.pyc\n'}
+[33.648568] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/plc_laptop_read.py to plc_laptop_read.cpython-310.pyc\n'}
+[33.650914] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/led_panel.py to led_panel.cpython-310.pyc\n'}
+[33.653257] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/plccomm2.py to plccomm2.cpython-310.pyc\n'}
+[33.654863] (-) TimerEvent: {}
+[33.656736] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/number_publisher.py to number_publisher.cpython-310.pyc\n'}
+[33.658694] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/__init__.py to __init__.cpython-310.pyc\n'}
+[33.659533] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/readdata.py to readdata.cpython-310.pyc\n'}
+[33.662717] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/hw_status_publisher.py to hw_status_publisher.cpython-310.pyc\n'}
+[33.664553] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/add_two_ints_server.py to add_two_ints_server.cpython-310.pyc\n'}
+[33.666300] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/summernode.py to summernode.cpython-310.pyc\n'}
+[33.668525] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/plc_laptop_rd_wr.py to plc_laptop_rd_wr.cpython-310.pyc\n'}
+[33.671574] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/plc_laptop_rd_wr_chat.py to plc_laptop_rd_wr_chat.cpython-310.pyc\n'}
+[33.674301] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/plc_laptop_read_chat.py to plc_laptop_read_chat.cpython-310.pyc\n'}
+[33.676765] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/code_template.py to code_template.cpython-310.pyc\n'}
+[33.678235] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/my_first_node.py to my_first_node.cpython-310.pyc\n'}
+[33.679933] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/add_two_ints_client_no_oop.py to add_two_ints_client_no_oop.cpython-310.pyc\n'}
+[33.681731] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/robots_news_station.py to robots_news_station.cpython-310.pyc\n'}
+[33.683613] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/smartphone.py to smartphone.cpython-310.pyc\n'}
+[33.685354] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/plccomm.py to plccomm.cpython-310.pyc\n'}
+[33.687735] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/compute_area.py to compute_area.cpython-310.pyc\n'}
+[33.689353] (my_py_pkg) StdoutLine: {'line': b'byte-compiling /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg/add_two_ints_client.py to add_two_ints_client.cpython-310.pyc\n'}
+[33.691264] (my_py_pkg) StdoutLine: {'line': b'running install_data\n'}
+[33.692042] (my_py_pkg) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/my_py_pkg/share/ament_index\n'}
+[33.692539] (my_py_pkg) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/my_py_pkg/share/ament_index/resource_index\n'}
+[33.692949] (my_py_pkg) StdoutLine: {'line': b'creating /home/mugugu/ros2_ws/install/my_py_pkg/share/ament_index/resource_index/packages\n'}
+[33.693588] (my_py_pkg) StdoutLine: {'line': b'copying resource/my_py_pkg -> /home/mugugu/ros2_ws/install/my_py_pkg/share/ament_index/resource_index/packages\n'}
+[33.693991] (my_py_pkg) StdoutLine: {'line': b'copying package.xml -> /home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg\n'}
+[33.694335] (my_py_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[33.703868] (my_py_pkg) StdoutLine: {'line': b'Copying ../../build/my_py_pkg/my_py_pkg.egg-info to /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg-0.0.0-py3.10.egg-info\n'}
+[33.707363] (my_py_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[33.755105] (-) TimerEvent: {}
+[33.792865] (my_py_pkg) StdoutLine: {'line': b'Installing add_two_ints_client script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.793825] (my_py_pkg) StdoutLine: {'line': b'Installing add_two_ints_no_oop script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.794584] (my_py_pkg) StdoutLine: {'line': b'Installing add_two_ints_server script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.795016] (my_py_pkg) StdoutLine: {'line': b'Installing battery script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.795634] (my_py_pkg) StdoutLine: {'line': b'Installing compute_area script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.796193] (my_py_pkg) StdoutLine: {'line': b'Installing hw_status_publisher script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.796762] (my_py_pkg) StdoutLine: {'line': b'Installing led_panel script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.797342] (my_py_pkg) StdoutLine: {'line': b'Installing number_publisher script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.797756] (my_py_pkg) StdoutLine: {'line': b'Installing plccomm script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.798127] (my_py_pkg) StdoutLine: {'line': b'Installing plccomm2 script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.798534] (my_py_pkg) StdoutLine: {'line': b'Installing py_node script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.799027] (my_py_pkg) StdoutLine: {'line': b'Installing readdata script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.799540] (my_py_pkg) StdoutLine: {'line': b'Installing robots_news_station script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.799803] (my_py_pkg) StdoutLine: {'line': b'Installing smartphone script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.800082] (my_py_pkg) StdoutLine: {'line': b'Installing summernode script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg\n'}
+[33.801435] (my_py_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/mugugu/ros2_ws/build/my_py_pkg/install.log'\n"}
+[33.855341] (-) TimerEvent: {}
+[33.918096] (my_py_pkg) CommandEnded: {'returncode': 0}
+[33.951786] (my_py_pkg) JobEnded: {'identifier': 'my_py_pkg', 'rc': 0}
+[33.954409] (my_robot_bringup) JobStarted: {'identifier': 'my_robot_bringup'}
+[33.956748] (-) TimerEvent: {}
+[33.985445] (my_robot_bringup) JobProgress: {'identifier': 'my_robot_bringup', 'progress': 'cmake'}
+[33.987574] (my_robot_bringup) Command: {'cmd': ['/usr/bin/cmake', '/home/mugugu/ros2_ws/src/my_robot_bringup', '-DCMAKE_INSTALL_PREFIX=/home/mugugu/ros2_ws/install/my_robot_bringup'], 'cwd': '/home/mugugu/ros2_ws/build/my_robot_bringup', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mugugu'), ('LC_TIME', 'sw_KE'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mugugu'), ('OLDPWD', '/home/mugugu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'sw_KE'), ('MANAGERPID', '1794'), ('SYSTEMD_EXEC_PID', '1956'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '7848'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mugugu'), ('JOURNAL_STREAM', '8:18570'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mugugu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926'), ('INVOCATION_ID', 'fd18e0b324de4b279fe602a3775c7f57'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'sw_KE'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'sw_KE'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WD2172'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'sw_KE'), ('TERMINATOR_UUID', 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'sw_KE'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'sw_KE'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mugugu/ros2_ws/build/my_robot_bringup'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'sw_KE'), ('LC_PAPER', 'sw_KE'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble')]), 'shell': False}
+[34.057007] (-) TimerEvent: {}
+[34.157723] (-) TimerEvent: {}
+[34.197799] (my_robot_bringup) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[34.257953] (-) TimerEvent: {}
+[34.358680] (-) TimerEvent: {}
+[34.410667] (my_robot_bringup) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[34.438752] (my_robot_bringup) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[34.458894] (-) TimerEvent: {}
+[34.559604] (-) TimerEvent: {}
+[34.660275] (-) TimerEvent: {}
+[34.697687] (my_robot_bringup) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[34.732311] (my_robot_bringup) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[34.733343] (my_robot_bringup) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[34.734995] (my_robot_bringup) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[34.747585] (my_robot_bringup) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[34.760475] (-) TimerEvent: {}
+[34.861161] (-) TimerEvent: {}
+[34.961832] (-) TimerEvent: {}
+[35.045756] (my_robot_bringup) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[35.062019] (-) TimerEvent: {}
+[35.080632] (my_robot_bringup) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[35.081844] (my_robot_bringup) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[35.083897] (my_robot_bringup) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[35.093119] (my_robot_bringup) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[35.162283] (-) TimerEvent: {}
+[35.262957] (-) TimerEvent: {}
+[35.363658] (-) TimerEvent: {}
+[35.464334] (-) TimerEvent: {}
+[35.564970] (-) TimerEvent: {}
+[35.665671] (-) TimerEvent: {}
+[35.731496] (my_robot_bringup) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[35.765892] (-) TimerEvent: {}
+[35.866600] (-) TimerEvent: {}
+[35.967247] (-) TimerEvent: {}
+[36.067920] (-) TimerEvent: {}
+[36.168647] (-) TimerEvent: {}
+[36.269412] (-) TimerEvent: {}
+[36.370249] (-) TimerEvent: {}
+[36.397857] (my_robot_bringup) StdoutLine: {'line': b'-- Configuring done\n'}
+[36.408913] (my_robot_bringup) StdoutLine: {'line': b'-- Generating done\n'}
+[36.416704] (my_robot_bringup) StdoutLine: {'line': b'-- Build files have been written to: /home/mugugu/ros2_ws/build/my_robot_bringup\n'}
+[36.432405] (my_robot_bringup) CommandEnded: {'returncode': 0}
+[36.435102] (my_robot_bringup) JobProgress: {'identifier': 'my_robot_bringup', 'progress': 'build'}
+[36.436468] (my_robot_bringup) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mugugu/ros2_ws/build/my_robot_bringup', '--', '-j8', '-l8'], 'cwd': '/home/mugugu/ros2_ws/build/my_robot_bringup', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mugugu'), ('LC_TIME', 'sw_KE'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mugugu'), ('OLDPWD', '/home/mugugu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'sw_KE'), ('MANAGERPID', '1794'), ('SYSTEMD_EXEC_PID', '1956'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '7848'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mugugu'), ('JOURNAL_STREAM', '8:18570'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mugugu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926'), ('INVOCATION_ID', 'fd18e0b324de4b279fe602a3775c7f57'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'sw_KE'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'sw_KE'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WD2172'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'sw_KE'), ('TERMINATOR_UUID', 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'sw_KE'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'sw_KE'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mugugu/ros2_ws/build/my_robot_bringup'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'sw_KE'), ('LC_PAPER', 'sw_KE'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble')]), 'shell': False}
+[36.470525] (-) TimerEvent: {}
+[36.571303] (-) TimerEvent: {}
+[36.588960] (my_robot_bringup) CommandEnded: {'returncode': 0}
+[36.591992] (my_robot_bringup) JobProgress: {'identifier': 'my_robot_bringup', 'progress': 'install'}
+[36.594981] (my_robot_bringup) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/mugugu/ros2_ws/build/my_robot_bringup'], 'cwd': '/home/mugugu/ros2_ws/build/my_robot_bringup', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mugugu'), ('LC_TIME', 'sw_KE'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mugugu'), ('OLDPWD', '/home/mugugu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'sw_KE'), ('MANAGERPID', '1794'), ('SYSTEMD_EXEC_PID', '1956'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '7848'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mugugu'), ('JOURNAL_STREAM', '8:18570'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mugugu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mugugu:@/tmp/.ICE-unix/1926,unix/mugugu:/tmp/.ICE-unix/1926'), ('INVOCATION_ID', 'fd18e0b324de4b279fe602a3775c7f57'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'sw_KE'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'sw_KE'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.WD2172'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'sw_KE'), ('TERMINATOR_UUID', 'urn:uuid:d7b01ac3-781a-4f1d-be47-5674d966c714'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'sw_KE'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'sw_KE'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mugugu/ros2_ws/build/my_robot_bringup'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'sw_KE'), ('LC_PAPER', 'sw_KE'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble')]), 'shell': False}
+[36.626662] (my_robot_bringup) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[36.627607] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/launch\n'}
+[36.628415] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/launch/robot_news.launch.py\n'}
+[36.629485] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/launch/number_app.launch.py\n'}
+[36.630605] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/ament_index/resource_index/package_run_dependencies/my_robot_bringup\n'}
+[36.631368] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/ament_index/resource_index/parent_prefix_path/my_robot_bringup\n'}
+[36.632098] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/environment/ament_prefix_path.sh\n'}
+[36.632730] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/environment/ament_prefix_path.dsv\n'}
+[36.633525] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/environment/path.sh\n'}
+[36.634318] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/environment/path.dsv\n'}
+[36.634982] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.bash\n'}
+[36.635398] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.sh\n'}
+[36.636160] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.zsh\n'}
+[36.636777] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.dsv\n'}
+[36.637457] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.dsv\n'}
+[36.637980] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/ament_index/resource_index/packages/my_robot_bringup\n'}
+[36.638684] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/cmake/my_robot_bringupConfig.cmake\n'}
+[36.639148] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/cmake/my_robot_bringupConfig-version.cmake\n'}
+[36.639764] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.xml\n'}
+[36.647719] (my_robot_bringup) CommandEnded: {'returncode': 0}
+[36.671629] (-) TimerEvent: {}
+[36.698509] (my_robot_bringup) JobEnded: {'identifier': 'my_robot_bringup', 'rc': 0}
+[36.701112] (-) EventReactorShutdown: {}

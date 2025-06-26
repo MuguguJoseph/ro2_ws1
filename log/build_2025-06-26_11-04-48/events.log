@@ -1,0 +1,77 @@
+[0.000000] (-) TimerEvent: {}
+[0.000325] (-) JobUnselected: {'identifier': 'my_cpp_pkg'}
+[0.000408] (-) JobUnselected: {'identifier': 'my_py_pkg'}
+[0.000467] (-) JobUnselected: {'identifier': 'my_robot_bringup'}
+[0.000518] (-) JobUnselected: {'identifier': 'my_robot_interfaces'}
+[0.000594] (-) JobUnselected: {'identifier': 'turtlesim_catch_them_all'}
+[0.000722] (minimal_opcua_test) JobQueued: {'identifier': 'minimal_opcua_test', 'dependencies': OrderedDict()}
+[0.000787] (minimal_opcua_test) JobStarted: {'identifier': 'minimal_opcua_test'}
+[0.097290] (-) TimerEvent: {}
+[0.197985] (-) TimerEvent: {}
+[0.298643] (-) TimerEvent: {}
+[0.399267] (-) TimerEvent: {}
+[0.499923] (-) TimerEvent: {}
+[0.600523] (-) TimerEvent: {}
+[0.701131] (-) TimerEvent: {}
+[0.801759] (-) TimerEvent: {}
+[0.902287] (-) TimerEvent: {}
+[1.002844] (-) TimerEvent: {}
+[1.103455] (-) TimerEvent: {}
+[1.204222] (-) TimerEvent: {}
+[1.304789] (-) TimerEvent: {}
+[1.405272] (-) TimerEvent: {}
+[1.505737] (-) TimerEvent: {}
+[1.606207] (-) TimerEvent: {}
+[1.706713] (-) TimerEvent: {}
+[1.807183] (-) TimerEvent: {}
+[1.907641] (-) TimerEvent: {}
+[2.008098] (-) TimerEvent: {}
+[2.108552] (-) TimerEvent: {}
+[2.209016] (-) TimerEvent: {}
+[2.309619] (-) TimerEvent: {}
+[2.410080] (-) TimerEvent: {}
+[2.414306] (minimal_opcua_test) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/mugugu/ros2_ws/build/minimal_opcua_test/build', '--no-deps', 'symlink_data', '--force'], 'cwd': '/home/mugugu/ros2_ws/build/minimal_opcua_test', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'mugugu', 'LC_TIME': 'sw_KE', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:/home/mugugu/dev_ws/install/xarm_planner/lib:/home/mugugu/dev_ws/install/xarm_moveit_servo/lib:/home/mugugu/dev_ws/install/xarm_gazebo/lib:/home/mugugu/dev_ws/install/xarm_controller/lib:/home/mugugu/dev_ws/install/xarm_api/lib:/home/mugugu/dev_ws/install/xarm_sdk/lib:/home/mugugu/dev_ws/install/xarm_msgs/lib:/home/mugugu/dev_ws/install/realsense_gazebo_plugin/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/mugugu', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/mugugu/ros2_ws/src', 'TERM_PROGRAM_VERSION': '1.101.1', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'sw_KE', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '1529', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '1691', 'BUNDLED_DEBUGPY_PATH': '/home/mugugu/.vscode/extensions/ms-python.debugpy-2025.8.0-linux-x64/bundled/libs/debugpy', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '2382', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/mugugu/dev_ws/install:/home/mugugu/ros2_ws/install:/home/mugugu/ros2_wspace/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'mugugu', 'JOURNAL_STREAM': '8:16719', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'mugugu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/mugugu/.vscode/extensions/ms-python.debugpy-2025.8.0-linux-x64/bundled/scripts/noConfigScripts:/home/mugugu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand', 'SESSION_MANAGER': 'local/mugugu:@/tmp/.ICE-unix/1663,unix/mugugu:/tmp/.ICE-unix/1663', 'INVOCATION_ID': '94f42abd9fa94355a1bf2754df5d8dc0', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'sw_KE', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/mugugu/.vscode/extensions/ms-python.debugpy-2025.8.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-81a579cbb1c581a3.txt', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'IBUS_DISABLE_SNOOPER': '1', 'LC_TELEPHONE': 'sw_KE', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.2H9I82', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-a107d77512.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all:/home/mugugu/ros2_ws/install/my_robot_bringup:/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/ros2_ws/install/my_cpp_pkg:/home/mugugu/ros2_ws/install/minimal_opcua_test:/home/mugugu/dev_ws/install/xarm_planner:/home/mugugu/dev_ws/install/xarm_moveit_servo:/home/mugugu/dev_ws/install/xarm_moveit_config:/home/mugugu/dev_ws/install/xarm_gazebo:/home/mugugu/dev_ws/install/xarm_controller:/home/mugugu/dev_ws/install/d435i_xarm_setup:/home/mugugu/dev_ws/install/xarm_api:/home/mugugu/dev_ws/install/xarm_sdk:/home/mugugu/dev_ws/install/xarm_msgs:/home/mugugu/dev_ws/install/xarm_description:/home/mugugu/dev_ws/install/uf_ros_lib:/home/mugugu/dev_ws/install/realsense_gazebo_plugin:/home/mugugu/dev_ws/install/mbot_demo:/home/mugugu/ros2_wspace/install/my_robot_controller:/opt/ros/humble', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'LC_NAME': 'sw_KE', 'TERMINATOR_UUID': 'urn:uuid:3906f4b9-18bb-445a-af6d-80ca29cb27d2', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'sw_KE', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'sw_KE', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/mugugu/ros2_ws/build/minimal_opcua_test', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/home/mugugu/ros2_ws/build/minimal_opcua_test:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:/home/mugugu/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/mugugu/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:/home/mugugu/ros2_wspace/install/my_robot_controller/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'sw_KE', 'LC_PAPER': 'sw_KE', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/mugugu/ros2_ws/install/my_robot_bringup:/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/ros2_ws/install/my_cpp_pkg:/home/mugugu/dev_ws/install/xarm_planner:/home/mugugu/dev_ws/install/xarm_moveit_servo:/home/mugugu/dev_ws/install/xarm_moveit_config:/home/mugugu/dev_ws/install/xarm_gazebo:/home/mugugu/dev_ws/install/xarm_controller:/home/mugugu/dev_ws/install/d435i_xarm_setup:/home/mugugu/dev_ws/install/xarm_api:/home/mugugu/dev_ws/install/xarm_sdk:/home/mugugu/dev_ws/install/xarm_msgs:/home/mugugu/dev_ws/install/xarm_description:/home/mugugu/dev_ws/install/realsense_gazebo_plugin:/home/mugugu/dev_ws/install/mbot_demo'}, 'shell': False}
+[2.512116] (-) TimerEvent: {}
+[2.616999] (-) TimerEvent: {}
+[2.717847] (-) TimerEvent: {}
+[2.818399] (-) TimerEvent: {}
+[2.918805] (-) TimerEvent: {}
+[3.019236] (-) TimerEvent: {}
+[3.119680] (-) TimerEvent: {}
+[3.220110] (-) TimerEvent: {}
+[3.320552] (-) TimerEvent: {}
+[3.420982] (-) TimerEvent: {}
+[3.429159] (minimal_opcua_test) StdoutLine: {'line': b'running develop\n'}
+[3.521162] (-) TimerEvent: {}
+[3.621628] (-) TimerEvent: {}
+[3.722074] (-) TimerEvent: {}
+[3.822505] (-) TimerEvent: {}
+[3.922978] (-) TimerEvent: {}
+[4.008342] (minimal_opcua_test) StdoutLine: {'line': b'running egg_info\n'}
+[4.009026] (minimal_opcua_test) StdoutLine: {'line': b'writing minimal_opcua_test.egg-info/PKG-INFO\n'}
+[4.009464] (minimal_opcua_test) StdoutLine: {'line': b'writing dependency_links to minimal_opcua_test.egg-info/dependency_links.txt\n'}
+[4.010156] (minimal_opcua_test) StdoutLine: {'line': b'writing entry points to minimal_opcua_test.egg-info/entry_points.txt\n'}
+[4.010779] (minimal_opcua_test) StdoutLine: {'line': b'writing requirements to minimal_opcua_test.egg-info/requires.txt\n'}
+[4.011269] (minimal_opcua_test) StdoutLine: {'line': b'writing top-level names to minimal_opcua_test.egg-info/top_level.txt\n'}
+[4.016403] (minimal_opcua_test) StdoutLine: {'line': b"reading manifest file 'minimal_opcua_test.egg-info/SOURCES.txt'\n"}
+[4.018869] (minimal_opcua_test) StdoutLine: {'line': b"writing manifest file 'minimal_opcua_test.egg-info/SOURCES.txt'\n"}
+[4.022826] (minimal_opcua_test) StdoutLine: {'line': b'running build_ext\n'}
+[4.023125] (-) TimerEvent: {}
+[4.023494] (minimal_opcua_test) StdoutLine: {'line': b'Creating /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal-opcua-test.egg-link (link to .)\n'}
+[4.026089] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_opcua_connect_only script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[4.026549] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_write_jointstates script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[4.026981] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_write_once_only script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[4.027435] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_write_onyl script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[4.027893] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_write_read script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[4.028129] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_write_read_jointstates script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[4.028413] (minimal_opcua_test) StdoutLine: {'line': b'Installing min_write_read_pose script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[4.028622] (minimal_opcua_test) StdoutLine: {'line': b'Installing minimal_opcua_node script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test\n'}
+[4.028932] (minimal_opcua_test) StdoutLine: {'line': b'\n'}
+[4.029148] (minimal_opcua_test) StdoutLine: {'line': b'Installed /home/mugugu/ros2_ws/build/minimal_opcua_test\n'}
+[4.029455] (minimal_opcua_test) StdoutLine: {'line': b'running symlink_data\n'}
+[4.029782] (minimal_opcua_test) StdoutLine: {'line': b'symbolically linking /home/mugugu/ros2_ws/build/minimal_opcua_test/resource/minimal_opcua_test -> /home/mugugu/ros2_ws/install/minimal_opcua_test/share/ament_index/resource_index/packages\n'}
+[4.030111] (minimal_opcua_test) StdoutLine: {'line': b'symbolically linking /home/mugugu/ros2_ws/build/minimal_opcua_test/package.xml -> /home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test\n'}
+[4.123368] (-) TimerEvent: {}
+[4.130418] (minimal_opcua_test) CommandEnded: {'returncode': 0}
+[4.181501] (minimal_opcua_test) JobEnded: {'identifier': 'minimal_opcua_test', 'rc': 0}
+[4.183652] (-) EventReactorShutdown: {}

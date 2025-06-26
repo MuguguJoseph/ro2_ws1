@@ -1,0 +1,17 @@
+[console_scripts]
+add_two_ints_client = my_py_pkg.add_two_ints_client:main
+add_two_ints_no_oop = my_py_pkg.add_two_ints_client_no_oop:main
+add_two_ints_server = my_py_pkg.add_two_ints_server:main
+battery = my_py_pkg.battery:main
+compute_area = my_py_pkg.compute_area:main
+hw_status_publisher = my_py_pkg.hw_status_publisher:main
+led_panel = my_py_pkg.led_panel:main
+number_publisher = my_py_pkg.number_publisher:main
+plccomm = my_py_pkg.plccomm:main
+plccomm2 = my_py_pkg.plccomm2:main
+py_node = my_py_pkg.my_first_node:main
+readdata = my_py_pkg.readdata:main
+robots_news_station = my_py_pkg.robots_news_station:main
+smartphone = my_py_pkg.smartphone:main
+summernode = my_py_pkg.summernode:main
+

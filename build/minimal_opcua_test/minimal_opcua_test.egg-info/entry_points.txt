@@ -1,0 +1,10 @@
+[console_scripts]
+min_opcua_connect_only = minimal_opcua_test.min_opcua_connect_only:main
+min_write_jointstates = minimal_opcua_test.min_write_jointstates:main
+min_write_once_only = minimal_opcua_test.min_write_once_only:main
+min_write_onyl = minimal_opcua_test.min_write_onyl:main
+min_write_read = minimal_opcua_test.min_write_read:main
+min_write_read_jointstates = minimal_opcua_test.min_write_read_jointstates:main
+min_write_read_pose = minimal_opcua_test.min_write_read_pose:main
+minimal_opcua_node = minimal_opcua_test.minimal_opcua_node:main
+

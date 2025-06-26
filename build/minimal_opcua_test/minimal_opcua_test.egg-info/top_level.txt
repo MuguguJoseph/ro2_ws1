@@ -1,0 +1,1 @@
+minimal_opcua_test
