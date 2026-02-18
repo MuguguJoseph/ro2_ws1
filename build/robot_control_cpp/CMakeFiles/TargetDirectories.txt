@@ -1,0 +1,10 @@
+/home/mugugu/ros2_ws/build/robot_control_cpp/CMakeFiles/uninstall.dir
+/home/mugugu/ros2_ws/build/robot_control_cpp/CMakeFiles/robot_control_cpp_uninstall.dir
+/home/mugugu/ros2_ws/build/robot_control_cpp/CMakeFiles/pick_and_place.dir
+/home/mugugu/ros2_ws/build/robot_control_cpp/CMakeFiles/test.dir
+/home/mugugu/ros2_ws/build/robot_control_cpp/CMakeFiles/edit_cache.dir
+/home/mugugu/ros2_ws/build/robot_control_cpp/CMakeFiles/rebuild_cache.dir
+/home/mugugu/ros2_ws/build/robot_control_cpp/CMakeFiles/list_install_components.dir
+/home/mugugu/ros2_ws/build/robot_control_cpp/CMakeFiles/install.dir
+/home/mugugu/ros2_ws/build/robot_control_cpp/CMakeFiles/install/local.dir
+/home/mugugu/ros2_ws/build/robot_control_cpp/CMakeFiles/install/strip.dir

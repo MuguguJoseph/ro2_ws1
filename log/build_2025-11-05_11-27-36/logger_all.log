@@ -1,0 +1,472 @@
+[0.549s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.549s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7080b0c66620>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7080b0c660b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7080b0c660b0>>, mixin_verb=('build',))
+[1.479s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.480s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.480s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.480s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.480s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.480s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.481s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/mugugu/ros2_ws'
+[1.481s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.481s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.482s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.483s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.483s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.527s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.528s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.529s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.529s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.529s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.530s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.530s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.531s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.531s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.531s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.532s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.532s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.532s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.533s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.533s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.533s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.533s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.533s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.533s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.534s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.534s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.534s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.534s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.534s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.535s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.535s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/minimal_opcua_test) by extensions ['ignore', 'ignore_ament_install']
+[1.535s] Level 1:colcon.colcon_core.package_identification:_identify(src/minimal_opcua_test) by extension 'ignore'
+[1.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/minimal_opcua_test) by extension 'ignore_ament_install'
+[1.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/minimal_opcua_test) by extensions ['colcon_pkg']
+[1.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/minimal_opcua_test) by extension 'colcon_pkg'
+[1.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/minimal_opcua_test) by extensions ['colcon_meta']
+[1.536s] Level 1:colcon.colcon_core.package_identification:_identify(src/minimal_opcua_test) by extension 'colcon_meta'
+[1.537s] Level 1:colcon.colcon_core.package_identification:_identify(src/minimal_opcua_test) by extensions ['ros']
+[1.537s] Level 1:colcon.colcon_core.package_identification:_identify(src/minimal_opcua_test) by extension 'ros'
+[1.548s] DEBUG:colcon.colcon_core.package_identification:Package 'src/minimal_opcua_test' with type 'ros.ament_python' and name 'minimal_opcua_test'
+[1.548s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cpp_pkg) by extensions ['ignore', 'ignore_ament_install']
+[1.549s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cpp_pkg) by extension 'ignore'
+[1.549s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cpp_pkg) by extension 'ignore_ament_install'
+[1.549s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cpp_pkg) by extensions ['colcon_pkg']
+[1.550s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cpp_pkg) by extension 'colcon_pkg'
+[1.550s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cpp_pkg) by extensions ['colcon_meta']
+[1.550s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cpp_pkg) by extension 'colcon_meta'
+[1.550s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cpp_pkg) by extensions ['ros']
+[1.550s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_cpp_pkg) by extension 'ros'
+[1.554s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_cpp_pkg' with type 'ros.ament_cmake' and name 'my_cpp_pkg'
+[1.554s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extensions ['ignore', 'ignore_ament_install']
+[1.555s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extension 'ignore'
+[1.555s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extension 'ignore_ament_install'
+[1.555s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extensions ['colcon_pkg']
+[1.555s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extension 'colcon_pkg'
+[1.555s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extensions ['colcon_meta']
+[1.556s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extension 'colcon_meta'
+[1.556s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extensions ['ros']
+[1.556s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_py_pkg) by extension 'ros'
+[1.559s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_py_pkg' with type 'ros.ament_python' and name 'my_py_pkg'
+[1.559s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[1.560s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'ignore'
+[1.560s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'ignore_ament_install'
+[1.560s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['colcon_pkg']
+[1.560s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'colcon_pkg'
+[1.560s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['colcon_meta']
+[1.561s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'colcon_meta'
+[1.561s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['ros']
+[1.561s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'ros'
+[1.563s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_bringup' with type 'ros.ament_cmake' and name 'my_robot_bringup'
+[1.563s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[1.564s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extension 'ignore'
+[1.564s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extension 'ignore_ament_install'
+[1.564s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extensions ['colcon_pkg']
+[1.564s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extension 'colcon_pkg'
+[1.565s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extensions ['colcon_meta']
+[1.565s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extension 'colcon_meta'
+[1.565s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extensions ['ros']
+[1.565s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_interfaces) by extension 'ros'
+[1.567s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_interfaces' with type 'ros.ament_cmake' and name 'my_robot_interfaces'
+[1.568s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_xarm_control) by extensions ['ignore', 'ignore_ament_install']
+[1.568s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_xarm_control) by extension 'ignore'
+[1.568s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_xarm_control) by extension 'ignore_ament_install'
+[1.568s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_xarm_control) by extensions ['colcon_pkg']
+[1.569s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_xarm_control) by extension 'colcon_pkg'
+[1.569s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_xarm_control) by extensions ['colcon_meta']
+[1.569s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_xarm_control) by extension 'colcon_meta'
+[1.569s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_xarm_control) by extensions ['ros']
+[1.569s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_xarm_control) by extension 'ros'
+[1.572s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_xarm_control' with type 'ros.ament_python' and name 'my_xarm_control'
+[1.572s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extensions ['ignore', 'ignore_ament_install']
+[1.572s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extension 'ignore'
+[1.573s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extension 'ignore_ament_install'
+[1.573s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extensions ['colcon_pkg']
+[1.573s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extension 'colcon_pkg'
+[1.573s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extensions ['colcon_meta']
+[1.573s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extension 'colcon_meta'
+[1.574s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extensions ['ros']
+[1.574s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlesim_catch_them_all) by extension 'ros'
+[1.579s] DEBUG:colcon.colcon_core.package_identification:Package 'src/turtlesim_catch_them_all' with type 'ros.ament_python' and name 'turtlesim_catch_them_all'
+[1.579s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.579s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.579s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.579s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.579s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.717s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.717s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.730s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 386 installed packages in /opt/ros/humble
+[1.738s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.953s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_args' from command line to 'None'
+[1.953s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_target' from command line to 'None'
+[1.953s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.953s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[1.953s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[1.954s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[1.954s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[1.954s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[1.954s] Level 5:colcon.colcon_core.verb:set package 'my_robot_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.954s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mugugu/ros2_ws/build/my_robot_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mugugu/ros2_ws/install/my_robot_interfaces', 'merge_install': False, 'path': '/home/mugugu/ros2_ws/src/my_robot_interfaces', 'symlink_install': False, 'test_result_base': None}
+[1.956s] Level 5:colcon.colcon_core.verb:set package 'my_xarm_control' build argument 'cmake_args' from command line to 'None'
+[1.956s] Level 5:colcon.colcon_core.verb:set package 'my_xarm_control' build argument 'cmake_target' from command line to 'None'
+[1.956s] Level 5:colcon.colcon_core.verb:set package 'my_xarm_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.956s] Level 5:colcon.colcon_core.verb:set package 'my_xarm_control' build argument 'cmake_clean_cache' from command line to 'False'
+[1.956s] Level 5:colcon.colcon_core.verb:set package 'my_xarm_control' build argument 'cmake_clean_first' from command line to 'False'
+[1.957s] Level 5:colcon.colcon_core.verb:set package 'my_xarm_control' build argument 'cmake_force_configure' from command line to 'False'
+[1.957s] Level 5:colcon.colcon_core.verb:set package 'my_xarm_control' build argument 'ament_cmake_args' from command line to 'None'
+[1.957s] Level 5:colcon.colcon_core.verb:set package 'my_xarm_control' build argument 'catkin_cmake_args' from command line to 'None'
+[1.957s] Level 5:colcon.colcon_core.verb:set package 'my_xarm_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.957s] DEBUG:colcon.colcon_core.verb:Building package 'my_xarm_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mugugu/ros2_ws/build/my_xarm_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mugugu/ros2_ws/install/my_xarm_control', 'merge_install': False, 'path': '/home/mugugu/ros2_ws/src/my_xarm_control', 'symlink_install': False, 'test_result_base': None}
+[1.959s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_args' from command line to 'None'
+[1.959s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_target' from command line to 'None'
+[1.959s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.959s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_clean_cache' from command line to 'False'
+[1.959s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_clean_first' from command line to 'False'
+[1.959s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'cmake_force_configure' from command line to 'False'
+[1.959s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'ament_cmake_args' from command line to 'None'
+[1.960s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'catkin_cmake_args' from command line to 'None'
+[1.960s] Level 5:colcon.colcon_core.verb:set package 'turtlesim_catch_them_all' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.960s] DEBUG:colcon.colcon_core.verb:Building package 'turtlesim_catch_them_all' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mugugu/ros2_ws/build/turtlesim_catch_them_all', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all', 'merge_install': False, 'path': '/home/mugugu/ros2_ws/src/turtlesim_catch_them_all', 'symlink_install': False, 'test_result_base': None}
+[1.962s] Level 5:colcon.colcon_core.verb:set package 'minimal_opcua_test' build argument 'cmake_args' from command line to 'None'
+[1.962s] Level 5:colcon.colcon_core.verb:set package 'minimal_opcua_test' build argument 'cmake_target' from command line to 'None'
+[1.962s] Level 5:colcon.colcon_core.verb:set package 'minimal_opcua_test' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.962s] Level 5:colcon.colcon_core.verb:set package 'minimal_opcua_test' build argument 'cmake_clean_cache' from command line to 'False'
+[1.962s] Level 5:colcon.colcon_core.verb:set package 'minimal_opcua_test' build argument 'cmake_clean_first' from command line to 'False'
+[1.963s] Level 5:colcon.colcon_core.verb:set package 'minimal_opcua_test' build argument 'cmake_force_configure' from command line to 'False'
+[1.963s] Level 5:colcon.colcon_core.verb:set package 'minimal_opcua_test' build argument 'ament_cmake_args' from command line to 'None'
+[1.963s] Level 5:colcon.colcon_core.verb:set package 'minimal_opcua_test' build argument 'catkin_cmake_args' from command line to 'None'
+[1.963s] Level 5:colcon.colcon_core.verb:set package 'minimal_opcua_test' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.963s] DEBUG:colcon.colcon_core.verb:Building package 'minimal_opcua_test' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mugugu/ros2_ws/build/minimal_opcua_test', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mugugu/ros2_ws/install/minimal_opcua_test', 'merge_install': False, 'path': '/home/mugugu/ros2_ws/src/minimal_opcua_test', 'symlink_install': False, 'test_result_base': None}
+[1.965s] Level 5:colcon.colcon_core.verb:set package 'my_cpp_pkg' build argument 'cmake_args' from command line to 'None'
+[1.965s] Level 5:colcon.colcon_core.verb:set package 'my_cpp_pkg' build argument 'cmake_target' from command line to 'None'
+[1.965s] Level 5:colcon.colcon_core.verb:set package 'my_cpp_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.965s] Level 5:colcon.colcon_core.verb:set package 'my_cpp_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[1.965s] Level 5:colcon.colcon_core.verb:set package 'my_cpp_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[1.965s] Level 5:colcon.colcon_core.verb:set package 'my_cpp_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[1.965s] Level 5:colcon.colcon_core.verb:set package 'my_cpp_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[1.966s] Level 5:colcon.colcon_core.verb:set package 'my_cpp_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[1.966s] Level 5:colcon.colcon_core.verb:set package 'my_cpp_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.966s] DEBUG:colcon.colcon_core.verb:Building package 'my_cpp_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mugugu/ros2_ws/build/my_cpp_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mugugu/ros2_ws/install/my_cpp_pkg', 'merge_install': False, 'path': '/home/mugugu/ros2_ws/src/my_cpp_pkg', 'symlink_install': False, 'test_result_base': None}
+[1.968s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_args' from command line to 'None'
+[1.968s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_target' from command line to 'None'
+[1.968s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.968s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[1.968s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[1.968s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[1.968s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[1.968s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[1.969s] Level 5:colcon.colcon_core.verb:set package 'my_py_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.969s] DEBUG:colcon.colcon_core.verb:Building package 'my_py_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mugugu/ros2_ws/build/my_py_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mugugu/ros2_ws/install/my_py_pkg', 'merge_install': False, 'path': '/home/mugugu/ros2_ws/src/my_py_pkg', 'symlink_install': False, 'test_result_base': None}
+[1.970s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_args' from command line to 'None'
+[1.971s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_target' from command line to 'None'
+[1.971s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.971s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[1.971s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[1.971s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[1.971s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[1.971s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[1.971s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.972s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/mugugu/ros2_ws/build/my_robot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/mugugu/ros2_ws/install/my_robot_bringup', 'merge_install': False, 'path': '/home/mugugu/ros2_ws/src/my_robot_bringup', 'symlink_install': False, 'test_result_base': None}
+[1.972s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.976s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.977s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mugugu/ros2_ws/src/my_robot_interfaces' with build type 'ament_cmake'
+[1.980s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mugugu/ros2_ws/src/my_robot_interfaces'
+[1.991s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.992s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.992s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.005s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/mugugu/ros2_ws/src/my_xarm_control' with build type 'ament_python'
+[2.006s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_xarm_control', 'ament_prefix_path')
+[2.007s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_xarm_control/share/my_xarm_control/hook/ament_prefix_path.ps1'
+[2.011s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_xarm_control/share/my_xarm_control/hook/ament_prefix_path.dsv'
+[2.013s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_xarm_control/share/my_xarm_control/hook/ament_prefix_path.sh'
+[2.018s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.018s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.030s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/mugugu/ros2_ws/src/turtlesim_catch_them_all' with build type 'ament_python'
+[2.031s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim_catch_them_all', 'ament_prefix_path')
+[2.032s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/ament_prefix_path.ps1'
+[2.034s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/ament_prefix_path.dsv'
+[2.036s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/ament_prefix_path.sh'
+[2.039s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.040s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.076s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mugugu/ros2_ws/build/my_robot_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mugugu/ros2_ws/build/my_robot_interfaces -- -j8 -l8
+[3.731s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/mugugu/ros2_ws/src/my_xarm_control'
+[3.732s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.732s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.020s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/mugugu/ros2_ws/src/turtlesim_catch_them_all'
+[5.021s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.022s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.045s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mugugu/ros2_ws/build/my_robot_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mugugu/ros2_ws/build/my_robot_interfaces -- -j8 -l8
+[5.087s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mugugu/ros2_ws/build/my_robot_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mugugu/ros2_ws/build/my_robot_interfaces
+[5.409s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_interfaces)
+[5.410s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mugugu/ros2_ws/build/my_robot_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/mugugu/ros2_ws/build/my_robot_interfaces
+[5.428s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces' for CMake module files
+[5.432s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces' for CMake config files
+[5.436s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_interfaces', 'cmake_prefix_path')
+[5.437s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.ps1'
+[5.440s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.dsv'
+[5.442s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.sh'
+[5.445s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib'
+[5.447s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_interfaces', 'ld_library_path_lib')
+[5.448s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.ps1'
+[5.451s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.dsv'
+[5.453s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.sh'
+[5.455s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces/bin'
+[5.456s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/pkgconfig/my_robot_interfaces.pc'
+[5.457s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/python3.10/site-packages'
+[5.460s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces/bin'
+[5.462s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.ps1'
+[5.468s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.dsv'
+[5.472s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.sh'
+[5.477s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.bash'
+[5.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.zsh'
+[5.487s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mugugu/ros2_ws/install/my_robot_interfaces/share/colcon-core/packages/my_robot_interfaces)
+[5.491s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_interfaces)
+[5.492s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces' for CMake module files
+[5.496s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces' for CMake config files
+[5.500s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_interfaces', 'cmake_prefix_path')
+[5.502s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.ps1'
+[5.504s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.dsv'
+[5.506s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/cmake_prefix_path.sh'
+[5.509s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib'
+[5.509s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_interfaces', 'ld_library_path_lib')
+[5.511s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.ps1'
+[5.513s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.dsv'
+[5.515s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/hook/ld_library_path_lib.sh'
+[5.518s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces/bin'
+[5.518s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/pkgconfig/my_robot_interfaces.pc'
+[5.520s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib/python3.10/site-packages'
+[5.523s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_interfaces/bin'
+[5.524s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.ps1'
+[5.527s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.dsv'
+[5.530s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.sh'
+[5.532s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.bash'
+[5.535s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_interfaces/share/my_robot_interfaces/package.zsh'
+[5.537s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mugugu/ros2_ws/install/my_robot_interfaces/share/colcon-core/packages/my_robot_interfaces)
+[5.538s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/mugugu/ros2_ws/src/my_py_pkg' with build type 'ament_python'
+[5.539s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_py_pkg', 'ament_prefix_path')
+[5.540s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/ament_prefix_path.ps1'
+[5.544s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/ament_prefix_path.dsv'
+[5.546s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/ament_prefix_path.sh'
+[5.550s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.550s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.568s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/mugugu/ros2_ws/src/minimal_opcua_test' with build type 'ament_python'
+[5.568s] Level 1:colcon.colcon_core.shell:create_environment_hook('minimal_opcua_test', 'ament_prefix_path')
+[5.570s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test/hook/ament_prefix_path.ps1'
+[5.573s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test/hook/ament_prefix_path.dsv'
+[5.575s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test/hook/ament_prefix_path.sh'
+[5.579s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.579s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.598s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mugugu/ros2_ws/src/my_cpp_pkg' with build type 'ament_cmake'
+[5.599s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mugugu/ros2_ws/src/my_cpp_pkg'
+[5.603s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.604s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.123s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/mugugu/ros2_ws/src/my_py_pkg'
+[7.124s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.124s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.427s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/mugugu/ros2_ws/src/minimal_opcua_test'
+[8.428s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.428s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.467s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mugugu/ros2_ws/build/my_cpp_pkg': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/mugugu/ros2_ws/build/my_cpp_pkg -- -j8 -l8
+[8.477s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mugugu/ros2_ws/src/my_xarm_control': PYTHONPATH=/home/mugugu/ros2_ws/build/my_xarm_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/my_xarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_xarm_control build --build-base /home/mugugu/ros2_ws/build/my_xarm_control/build install --record /home/mugugu/ros2_ws/build/my_xarm_control/install.log --single-version-externally-managed install_data
+[8.489s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mugugu/ros2_ws/src/turtlesim_catch_them_all': PYTHONPATH=/home/mugugu/ros2_ws/build/turtlesim_catch_them_all/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtlesim_catch_them_all build --build-base /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build install --record /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/install.log --single-version-externally-managed install_data
+[8.696s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mugugu/ros2_ws/build/my_cpp_pkg' returned '0': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/mugugu/ros2_ws/build/my_cpp_pkg -- -j8 -l8
+[8.712s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mugugu/ros2_ws/build/my_cpp_pkg': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/mugugu/ros2_ws/build/my_cpp_pkg
+[8.765s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_cpp_pkg)
+[8.767s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg' for CMake module files
+[8.771s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg' for CMake config files
+[8.773s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mugugu/ros2_ws/build/my_cpp_pkg' returned '0': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/mugugu/ros2_ws/build/my_cpp_pkg
+[8.775s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_cpp_pkg', 'cmake_prefix_path')
+[8.777s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/hook/cmake_prefix_path.ps1'
+[8.780s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/hook/cmake_prefix_path.dsv'
+[8.782s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/hook/cmake_prefix_path.sh'
+[8.785s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg/bin'
+[8.786s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg/lib/pkgconfig/my_cpp_pkg.pc'
+[8.787s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg/lib/python3.10/site-packages'
+[8.790s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg/bin'
+[8.791s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.ps1'
+[8.794s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.dsv'
+[8.797s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.sh'
+[8.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.bash'
+[8.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.zsh'
+[8.804s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mugugu/ros2_ws/install/my_cpp_pkg/share/colcon-core/packages/my_cpp_pkg)
+[8.807s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_cpp_pkg)
+[8.809s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg' for CMake module files
+[8.811s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg' for CMake config files
+[8.813s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_cpp_pkg', 'cmake_prefix_path')
+[8.815s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/hook/cmake_prefix_path.ps1'
+[8.817s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/hook/cmake_prefix_path.dsv'
+[8.819s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/hook/cmake_prefix_path.sh'
+[8.822s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg/bin'
+[8.823s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg/lib/pkgconfig/my_cpp_pkg.pc'
+[8.824s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg/lib/python3.10/site-packages'
+[8.827s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_cpp_pkg/bin'
+[8.829s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.ps1'
+[8.832s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.dsv'
+[8.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.sh'
+[8.838s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.bash'
+[8.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.zsh'
+[8.843s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mugugu/ros2_ws/install/my_cpp_pkg/share/colcon-core/packages/my_cpp_pkg)
+[10.128s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_xarm_control' for CMake module files
+[10.132s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mugugu/ros2_ws/src/my_xarm_control' returned '0': PYTHONPATH=/home/mugugu/ros2_ws/build/my_xarm_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/my_xarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_xarm_control build --build-base /home/mugugu/ros2_ws/build/my_xarm_control/build install --record /home/mugugu/ros2_ws/build/my_xarm_control/install.log --single-version-externally-managed install_data
+[10.134s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_xarm_control' for CMake config files
+[10.136s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_xarm_control/lib'
+[10.137s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_xarm_control/bin'
+[10.137s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_xarm_control/lib/pkgconfig/my_xarm_control.pc'
+[10.139s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_xarm_control/lib/python3.10/site-packages'
+[10.139s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_xarm_control', 'pythonpath')
+[10.140s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_xarm_control/share/my_xarm_control/hook/pythonpath.ps1'
+[10.143s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_xarm_control/share/my_xarm_control/hook/pythonpath.dsv'
+[10.145s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_xarm_control/share/my_xarm_control/hook/pythonpath.sh'
+[10.150s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_xarm_control/bin'
+[10.150s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_xarm_control)
+[10.151s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_xarm_control/share/my_xarm_control/package.ps1'
+[10.154s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mugugu/ros2_ws/install/my_xarm_control/share/my_xarm_control/package.dsv'
+[10.157s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_xarm_control/share/my_xarm_control/package.sh'
+[10.159s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_xarm_control/share/my_xarm_control/package.bash'
+[10.163s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_xarm_control/share/my_xarm_control/package.zsh'
+[10.165s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mugugu/ros2_ws/install/my_xarm_control/share/colcon-core/packages/my_xarm_control)
+[10.172s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all' for CMake module files
+[10.174s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mugugu/ros2_ws/src/turtlesim_catch_them_all' returned '0': PYTHONPATH=/home/mugugu/ros2_ws/build/turtlesim_catch_them_all/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/turtlesim_catch_them_all build --build-base /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/build install --record /home/mugugu/ros2_ws/build/turtlesim_catch_them_all/install.log --single-version-externally-managed install_data
+[10.176s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all' for CMake config files
+[10.179s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib'
+[10.180s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/bin'
+[10.180s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/pkgconfig/turtlesim_catch_them_all.pc'
+[10.181s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/lib/python3.10/site-packages'
+[10.182s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlesim_catch_them_all', 'pythonpath')
+[10.183s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/pythonpath.ps1'
+[10.185s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/pythonpath.dsv'
+[10.187s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/hook/pythonpath.sh'
+[10.191s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/bin'
+[10.191s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlesim_catch_them_all)
+[10.193s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/package.ps1'
+[10.197s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/package.dsv'
+[10.200s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/package.sh'
+[10.203s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/package.bash'
+[10.204s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/turtlesim_catch_them_all/package.zsh'
+[10.206s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mugugu/ros2_ws/install/turtlesim_catch_them_all/share/colcon-core/packages/turtlesim_catch_them_all)
+[10.821s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mugugu/ros2_ws/src/my_py_pkg': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_py_pkg build --build-base /home/mugugu/ros2_ws/build/my_py_pkg/build install --record /home/mugugu/ros2_ws/build/my_py_pkg/install.log --single-version-externally-managed install_data
+[10.927s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mugugu/ros2_ws/src/minimal_opcua_test': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/minimal_opcua_test build --build-base /home/mugugu/ros2_ws/build/minimal_opcua_test/build install --record /home/mugugu/ros2_ws/build/minimal_opcua_test/install.log --single-version-externally-managed install_data
+[12.327s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_py_pkg' for CMake module files
+[12.331s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mugugu/ros2_ws/src/my_py_pkg' returned '0': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_py_pkg build --build-base /home/mugugu/ros2_ws/build/my_py_pkg/build install --record /home/mugugu/ros2_ws/build/my_py_pkg/install.log --single-version-externally-managed install_data
+[12.333s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_py_pkg' for CMake config files
+[12.337s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_py_pkg/lib'
+[12.337s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_py_pkg/bin'
+[12.338s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_py_pkg/lib/pkgconfig/my_py_pkg.pc'
+[12.339s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages'
+[12.340s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_py_pkg', 'pythonpath')
+[12.342s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/pythonpath.ps1'
+[12.349s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/pythonpath.dsv'
+[12.351s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg/hook/pythonpath.sh'
+[12.354s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_py_pkg/bin'
+[12.354s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_py_pkg)
+[12.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg/package.ps1'
+[12.358s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg/package.dsv'
+[12.360s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg/package.sh'
+[12.362s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg/package.bash'
+[12.364s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_py_pkg/share/my_py_pkg/package.zsh'
+[12.366s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mugugu/ros2_ws/install/my_py_pkg/share/colcon-core/packages/my_py_pkg)
+[12.367s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/mugugu/ros2_ws/src/my_robot_bringup' with build type 'ament_cmake'
+[12.368s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/mugugu/ros2_ws/src/my_robot_bringup'
+[12.369s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.369s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.419s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mugugu/ros2_ws/build/my_robot_bringup': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/mugugu/ros2_ws/build/my_robot_bringup -- -j8 -l8
+[12.462s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/minimal_opcua_test' for CMake module files
+[12.465s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mugugu/ros2_ws/src/minimal_opcua_test' returned '0': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/minimal_opcua_test build --build-base /home/mugugu/ros2_ws/build/minimal_opcua_test/build install --record /home/mugugu/ros2_ws/build/minimal_opcua_test/install.log --single-version-externally-managed install_data
+[12.468s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/minimal_opcua_test' for CMake config files
+[12.470s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/minimal_opcua_test/lib'
+[12.470s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/minimal_opcua_test/bin'
+[12.471s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/pkgconfig/minimal_opcua_test.pc'
+[12.472s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages'
+[12.472s] Level 1:colcon.colcon_core.shell:create_environment_hook('minimal_opcua_test', 'pythonpath')
+[12.473s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test/hook/pythonpath.ps1'
+[12.475s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test/hook/pythonpath.dsv'
+[12.477s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test/hook/pythonpath.sh'
+[12.480s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/minimal_opcua_test/bin'
+[12.481s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(minimal_opcua_test)
+[12.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test/package.ps1'
+[12.485s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test/package.dsv'
+[12.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test/package.sh'
+[12.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test/package.bash'
+[12.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test/package.zsh'
+[12.494s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mugugu/ros2_ws/install/minimal_opcua_test/share/colcon-core/packages/minimal_opcua_test)
+[12.565s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mugugu/ros2_ws/build/my_robot_bringup' returned '0': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/mugugu/ros2_ws/build/my_robot_bringup -- -j8 -l8
+[12.572s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/mugugu/ros2_ws/build/my_robot_bringup': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/mugugu/ros2_ws/build/my_robot_bringup
+[12.613s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_bringup)
+[12.614s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup' for CMake module files
+[12.617s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/mugugu/ros2_ws/build/my_robot_bringup' returned '0': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/mugugu/ros2_ws/build/my_robot_bringup
+[12.618s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup' for CMake config files
+[12.620s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_bringup', 'cmake_prefix_path')
+[12.622s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.ps1'
+[12.625s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.dsv'
+[12.627s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.sh'
+[12.630s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup/bin'
+[12.631s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup/lib/pkgconfig/my_robot_bringup.pc'
+[12.632s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup/lib/python3.10/site-packages'
+[12.634s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup/bin'
+[12.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.ps1'
+[12.637s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.dsv'
+[12.640s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.sh'
+[12.642s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.bash'
+[12.645s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.zsh'
+[12.646s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mugugu/ros2_ws/install/my_robot_bringup/share/colcon-core/packages/my_robot_bringup)
+[12.649s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_bringup)
+[12.650s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup' for CMake module files
+[12.651s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup' for CMake config files
+[12.652s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_bringup', 'cmake_prefix_path')
+[12.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.ps1'
+[12.654s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.dsv'
+[12.656s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.sh'
+[12.658s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup/bin'
+[12.658s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup/lib/pkgconfig/my_robot_bringup.pc'
+[12.659s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup/lib/python3.10/site-packages'
+[12.661s] Level 1:colcon.colcon_core.environment:checking '/home/mugugu/ros2_ws/install/my_robot_bringup/bin'
+[12.662s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.ps1'
+[12.664s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.dsv'
+[12.666s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.sh'
+[12.668s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.bash'
+[12.670s] INFO:colcon.colcon_core.shell:Creating package script '/home/mugugu/ros2_ws/install/my_robot_bringup/share/my_robot_bringup/package.zsh'
+[12.672s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/mugugu/ros2_ws/install/my_robot_bringup/share/colcon-core/packages/my_robot_bringup)
+[12.673s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[12.674s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[12.675s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[12.675s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[12.699s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[12.700s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[12.700s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[12.761s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[12.762s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mugugu/ros2_ws/install/local_setup.ps1'
+[12.766s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mugugu/ros2_ws/install/_local_setup_util_ps1.py'
+[12.775s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mugugu/ros2_ws/install/setup.ps1'
+[12.778s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mugugu/ros2_ws/install/local_setup.sh'
+[12.782s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/mugugu/ros2_ws/install/_local_setup_util_sh.py'
+[12.786s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mugugu/ros2_ws/install/setup.sh'
+[12.790s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mugugu/ros2_ws/install/local_setup.bash'
+[12.793s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mugugu/ros2_ws/install/setup.bash'
+[12.798s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/mugugu/ros2_ws/install/local_setup.zsh'
+[12.801s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/mugugu/ros2_ws/install/setup.zsh'

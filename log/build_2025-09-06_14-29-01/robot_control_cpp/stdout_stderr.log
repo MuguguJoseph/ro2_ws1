@@ -1,0 +1,66 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/pick_and_place.dir/src/pick_and_place.cpp.o[0m
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:28:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kexperiment[m[K’ was not declared in this scope
+   28 |     auto arm_node = std::make_shared<[01;31m[Kexperiment[m[K::ExperimentNode>(node, ARM_GROUP);
+      |                                      [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:28:26:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   28 |     auto arm_node = std::[01;31m[Kmake_shared<experiment::ExperimentNode>[m[K(node, ARM_GROUP);
+      |                          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:28:65:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_shared<<expression error> >(std::shared_ptr<rclcpp::Node>&, std::string&)[m[K’
+   28 |     auto arm_node = [01;31m[Kstd::make_shared<experiment::ExperimentNode>(node, ARM_GROUP)[m[K;
+      |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:77[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)[m[K’
+  875 |     [01;36m[Kmake_shared[m[K(_Args&&... __args)
+      |     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:28:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   28 |     auto arm_node = [01;31m[Kstd::make_shared<experiment::ExperimentNode>(node, ARM_GROUP)[m[K;
+      |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:30:30:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   30 |     auto gripper_node = std::[01;31m[Kmake_shared<experiment::ExperimentNode>[m[K(node, GRIPPER_GROUP);
+      |                              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:30:69:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_shared<experiment>(std::shared_ptr<rclcpp::Node>&, std::string&)[m[K’
+   30 |     auto gripper_node = [01;31m[Kstd::make_shared<experiment::ExperimentNode>(node, GRIPPER_GROUP)[m[K;
+      |                         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:77[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:1[m[K:
+[01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)[m[K’
+  875 |     [01;36m[Kmake_shared[m[K(_Args&&... __args)
+      |     [01;36m[K^~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:41:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ has not been declared
+   41 |     [01;31m[Kgeometry_msgs[m[K::msg::Pose idler_pick_pose = []
+      |     [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:52:7:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+   52 |     }([01;31m[K)[m[K;
+      |       [01;31m[K^[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:55:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ has not been declared
+   55 |     [01;31m[Kgeometry_msgs[m[K::msg::Pose idler_place_pose = []
+      |     [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:66:7:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+   66 |     }([01;31m[K)[m[K;
+      |       [01;31m[K^[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:[m[K In lambda function:
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:76:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing element_type = struct my_robot_interfaces::msg::ActivateRobot_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct my_robot_interfaces::msg::ActivateRobot_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kdata[m[K’
+   76 |             activate_robot = msg->[01;31m[Kdata[m[K;  // Assuming ActivateRobot.msg has a boolean field named 'data'
+      |                                   [01;31m[K^~~~[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:88:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ has not been declared
+   88 |             [01;31m[Kgeometry_msgs[m[K::msg::Pose pick_pose = idler_pick_pose;
+      |             [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:89:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ has not been declared
+   89 |             [01;31m[Kgeometry_msgs[m[K::msg::Pose place_pose = idler_place_pose;
+      |             [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:95:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kpick_pose[m[K’ was not declared in this scope
+   95 |             arm_node->planToTargetPose([01;31m[Kpick_pose[m[K);
+      |                                        [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:107:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kplace_pose[m[K’ was not declared in this scope
+  107 |             arm_node->planToTargetPose([01;31m[Kplace_pose[m[K);
+      |                                        [01;31m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pick_and_place.dir/build.make:76: CMakeFiles/pick_and_place.dir/src/pick_and_place.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pick_and_place.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

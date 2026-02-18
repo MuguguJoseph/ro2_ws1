@@ -1,0 +1,31 @@
+[5.733s] Invoking command in '/home/mugugu/ros2_ws/src/minimal_opcua_test': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/minimal_opcua_test build --build-base /home/mugugu/ros2_ws/build/minimal_opcua_test/build install --record /home/mugugu/ros2_ws/build/minimal_opcua_test/install.log --single-version-externally-managed install_data
+[6.768s] running egg_info
+[6.769s] writing ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/PKG-INFO
+[6.770s] writing dependency_links to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/dependency_links.txt
+[6.771s] writing entry points to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/entry_points.txt
+[6.772s] writing requirements to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/requires.txt
+[6.772s] writing top-level names to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/top_level.txt
+[6.778s] reading manifest file '../../build/minimal_opcua_test/minimal_opcua_test.egg-info/SOURCES.txt'
+[6.786s] writing manifest file '../../build/minimal_opcua_test/minimal_opcua_test.egg-info/SOURCES.txt'
+[6.788s] running build
+[6.788s] running build_py
+[6.789s] running install
+[6.792s] running install_lib
+[6.799s] running install_data
+[6.799s] running install_egg_info
+[6.808s] removing '/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test-0.0.0-py3.10.egg-info' (and everything under it)
+[6.809s] Copying ../../build/minimal_opcua_test/minimal_opcua_test.egg-info to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test-0.0.0-py3.10.egg-info
+[6.812s] running install_scripts
+[6.892s] Installing min_opcua_connect_only script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[6.893s] Installing min_write_jointstates script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[6.893s] Installing min_write_jointstates1 script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[6.894s] Installing min_write_jointstates2 script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[6.895s] Installing min_write_jointstates3 script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[6.895s] Installing min_write_jointstates4 script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[6.896s] Installing min_write_once_only script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[6.897s] Installing min_write_onyl script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[6.897s] Installing min_write_read script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[6.898s] Installing min_write_read_pose script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[6.899s] Installing minimal_opcua_node script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[6.900s] writing list of installed files to '/home/mugugu/ros2_ws/build/minimal_opcua_test/install.log'
+[6.991s] Invoked command in '/home/mugugu/ros2_ws/src/minimal_opcua_test' returned '0': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/minimal_opcua_test build --build-base /home/mugugu/ros2_ws/build/minimal_opcua_test/build install --record /home/mugugu/ros2_ws/build/minimal_opcua_test/install.log --single-version-externally-managed install_data

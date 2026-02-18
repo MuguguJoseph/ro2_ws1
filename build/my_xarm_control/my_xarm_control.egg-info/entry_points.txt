@@ -1,0 +1,3 @@
+[console_scripts]
+xarm_motion_planner1 = my_xarm_control.xarm_motion_planner1:main
+

@@ -1,0 +1,22 @@
+[3.159s] Invoking command in '/home/mugugu/ros2_ws/build/minimal_opcua_test': PYTHONPATH=/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mugugu/ros2_ws/build/minimal_opcua_test/build --no-deps symlink_data
+[4.183s] running develop
+[4.824s] running egg_info
+[4.824s] writing minimal_opcua_test.egg-info/PKG-INFO
+[4.825s] writing dependency_links to minimal_opcua_test.egg-info/dependency_links.txt
+[4.825s] writing entry points to minimal_opcua_test.egg-info/entry_points.txt
+[4.826s] writing requirements to minimal_opcua_test.egg-info/requires.txt
+[4.826s] writing top-level names to minimal_opcua_test.egg-info/top_level.txt
+[4.831s] reading manifest file 'minimal_opcua_test.egg-info/SOURCES.txt'
+[4.834s] writing manifest file 'minimal_opcua_test.egg-info/SOURCES.txt'
+[4.839s] running build_ext
+[4.839s] Creating /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal-opcua-test.egg-link (link to .)
+[4.844s] Installing min_opcua_connect_only script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[4.845s] Installing min_write_once_only script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[4.845s] Installing min_write_onyl script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[4.846s] Installing min_write_read script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[4.847s] Installing min_write_read_pose script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[4.848s] Installing minimal_opcua_node script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[4.848s] 
+[4.849s] Installed /home/mugugu/ros2_ws/build/minimal_opcua_test
+[4.849s] running symlink_data
+[4.946s] Invoked command in '/home/mugugu/ros2_ws/build/minimal_opcua_test' returned '0': PYTHONPATH=/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mugugu/ros2_ws/build/minimal_opcua_test/build --no-deps symlink_data

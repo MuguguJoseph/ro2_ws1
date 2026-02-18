@@ -1,0 +1,41 @@
+[2.697s] Invoking command in '/home/mugugu/ros2_ws/build/my_cpp_pkg': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/dev_ws/install/xarm_planner:/home/mugugu/dev_ws/install/xarm_moveit_servo:/home/mugugu/dev_ws/install/xarm_moveit_config:/home/mugugu/dev_ws/install/xarm_gazebo:/home/mugugu/dev_ws/install/xarm_controller:/home/mugugu/dev_ws/install/xarm_api:/home/mugugu/dev_ws/install/xarm_sdk:/home/mugugu/dev_ws/install/xarm7_hybrid_state_machine:/home/mugugu/dev_ws/install/moveit_nodes_pkg:/home/mugugu/dev_ws/install/xarm_msgs:/home/mugugu/dev_ws/install/xarm_description:/home/mugugu/dev_ws/install/realsense_gazebo_plugin:/home/mugugu/dev_ws/install/mbot_demo:/home/mugugu/dev_ws/install/xarm_custom_nodes:/home/mugugu/dev_ws/install/xarm7_voice_command_api:/home/mugugu/dev_ws/install/uf_ros_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/mugugu/ros2_ws/build/my_cpp_pkg -- -j8 -l8
+[2.795s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.499s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[3.688s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.700s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.726s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.772s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.835s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.996s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.003s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.522s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.837s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.155s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.155s] -- Configured cppcheck include dirs: 
+[5.156s] -- Configured cppcheck exclude dirs and/or files: 
+[5.160s] -- Added test 'lint_cmake' to check CMake code style
+[5.163s] -- Added test 'uncrustify' to check C / C++ code style
+[5.163s] -- Configured uncrustify additional arguments: 
+[5.166s] -- Added test 'xmllint' to check XML markup files
+[5.169s] -- Configuring done
+[5.184s] -- Generating done
+[5.195s] -- Build files have been written to: /home/mugugu/ros2_ws/build/my_cpp_pkg
+[5.300s] Invoked command in '/home/mugugu/ros2_ws/build/my_cpp_pkg' returned '0': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/dev_ws/install/xarm_planner:/home/mugugu/dev_ws/install/xarm_moveit_servo:/home/mugugu/dev_ws/install/xarm_moveit_config:/home/mugugu/dev_ws/install/xarm_gazebo:/home/mugugu/dev_ws/install/xarm_controller:/home/mugugu/dev_ws/install/xarm_api:/home/mugugu/dev_ws/install/xarm_sdk:/home/mugugu/dev_ws/install/xarm7_hybrid_state_machine:/home/mugugu/dev_ws/install/moveit_nodes_pkg:/home/mugugu/dev_ws/install/xarm_msgs:/home/mugugu/dev_ws/install/xarm_description:/home/mugugu/dev_ws/install/realsense_gazebo_plugin:/home/mugugu/dev_ws/install/mbot_demo:/home/mugugu/dev_ws/install/xarm_custom_nodes:/home/mugugu/dev_ws/install/xarm7_voice_command_api:/home/mugugu/dev_ws/install/uf_ros_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/mugugu/ros2_ws/build/my_cpp_pkg -- -j8 -l8
+[5.310s] Invoking command in '/home/mugugu/ros2_ws/build/my_cpp_pkg': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/dev_ws/install/xarm_planner:/home/mugugu/dev_ws/install/xarm_moveit_servo:/home/mugugu/dev_ws/install/xarm_moveit_config:/home/mugugu/dev_ws/install/xarm_gazebo:/home/mugugu/dev_ws/install/xarm_controller:/home/mugugu/dev_ws/install/xarm_api:/home/mugugu/dev_ws/install/xarm_sdk:/home/mugugu/dev_ws/install/xarm7_hybrid_state_machine:/home/mugugu/dev_ws/install/moveit_nodes_pkg:/home/mugugu/dev_ws/install/xarm_msgs:/home/mugugu/dev_ws/install/xarm_description:/home/mugugu/dev_ws/install/realsense_gazebo_plugin:/home/mugugu/dev_ws/install/mbot_demo:/home/mugugu/dev_ws/install/xarm_custom_nodes:/home/mugugu/dev_ws/install/xarm7_voice_command_api:/home/mugugu/dev_ws/install/uf_ros_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/mugugu/ros2_ws/build/my_cpp_pkg
+[5.338s] -- Install configuration: ""
+[5.339s] -- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/my_cpp_pkg
+[5.340s] -- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/my_cpp_pkg
+[5.340s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.sh
+[5.341s] -- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.dsv
+[5.342s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.sh
+[5.343s] -- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.dsv
+[5.344s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.bash
+[5.344s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.sh
+[5.345s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.zsh
+[5.345s] -- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.dsv
+[5.346s] -- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.dsv
+[5.346s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/packages/my_cpp_pkg
+[5.347s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig.cmake
+[5.347s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig-version.cmake
+[5.348s] -- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.xml
+[5.354s] Invoked command in '/home/mugugu/ros2_ws/build/my_cpp_pkg' returned '0': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/dev_ws/install/xarm_planner:/home/mugugu/dev_ws/install/xarm_moveit_servo:/home/mugugu/dev_ws/install/xarm_moveit_config:/home/mugugu/dev_ws/install/xarm_gazebo:/home/mugugu/dev_ws/install/xarm_controller:/home/mugugu/dev_ws/install/xarm_api:/home/mugugu/dev_ws/install/xarm_sdk:/home/mugugu/dev_ws/install/xarm7_hybrid_state_machine:/home/mugugu/dev_ws/install/moveit_nodes_pkg:/home/mugugu/dev_ws/install/xarm_msgs:/home/mugugu/dev_ws/install/xarm_description:/home/mugugu/dev_ws/install/realsense_gazebo_plugin:/home/mugugu/dev_ws/install/mbot_demo:/home/mugugu/dev_ws/install/xarm_custom_nodes:/home/mugugu/dev_ws/install/xarm7_voice_command_api:/home/mugugu/dev_ws/install/uf_ros_lib:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/mugugu/ros2_ws/build/my_cpp_pkg

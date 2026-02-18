@@ -1,1 +1,1 @@
-python3-opcua:rclpy:turtlesim.msg
+my_robot_interfaces:python3-opcua:rclcpp:rclpy:sensor_msgs:std_msgs:turtlesim

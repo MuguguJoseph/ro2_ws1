@@ -1,0 +1,10 @@
+[0.012s] Invoking command in '/home/mugugu/ros2_ws/build/robot_control_cpp': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/mugugu/ros2_ws/build/robot_control_cpp -- -j8 -l8
+[0.067s] [ 50%] [32mBuilding CXX object CMakeFiles/pick_and_place.dir/src/pick_and_place.cpp.o[0m
+[0.277s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Kstd_msgs/msg/bool.hpp: No such file or directory
+[0.277s]     5 | #include [01;31m[K"std_msgs/msg/bool.hpp"[m[K  // Added for Bool message
+[0.277s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.278s] compilation terminated.
+[0.280s] gmake[2]: *** [CMakeFiles/pick_and_place.dir/build.make:76: CMakeFiles/pick_and_place.dir/src/pick_and_place.cpp.o] Error 1
+[0.280s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pick_and_place.dir/all] Error 2
+[0.280s] gmake: *** [Makefile:146: all] Error 2
+[0.283s] Invoked command in '/home/mugugu/ros2_ws/build/robot_control_cpp' returned '2': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/mugugu/ros2_ws/build/robot_control_cpp -- -j8 -l8

@@ -76,6 +76,7 @@ CMakeFiles/my_robot_interfaces: rosidl_cmake/srv/SetLed_Request.msg
 CMakeFiles/my_robot_interfaces: rosidl_cmake/srv/SetLed_Response.msg
 CMakeFiles/my_robot_interfaces: /home/mugugu/ros2_ws/src/my_robot_interfaces/msg/Turtle.msg
 CMakeFiles/my_robot_interfaces: /home/mugugu/ros2_ws/src/my_robot_interfaces/msg/TurtleArray.msg
+CMakeFiles/my_robot_interfaces: /home/mugugu/ros2_ws/src/my_robot_interfaces/msg/ActivateRobot.msg
 
 my_robot_interfaces: CMakeFiles/my_robot_interfaces
 my_robot_interfaces: CMakeFiles/my_robot_interfaces.dir/build.make

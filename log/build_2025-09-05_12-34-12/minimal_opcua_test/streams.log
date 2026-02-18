@@ -1,0 +1,62 @@
+[4.466s] Invoking command in '/home/mugugu/ros2_ws/build/minimal_opcua_test': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/mugugu/ros2_ws/build/minimal_opcua_test/build
+[5.739s] running develop
+[6.667s] Removing /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal-opcua-test.egg-link (link to .)
+[6.805s] Invoked command in '/home/mugugu/ros2_ws/build/minimal_opcua_test' returned '0': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/mugugu/ros2_ws/build/minimal_opcua_test/build
+[6.811s] Invoking command in '/home/mugugu/ros2_ws/src/minimal_opcua_test': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/minimal_opcua_test build --build-base /home/mugugu/ros2_ws/build/minimal_opcua_test/build install --record /home/mugugu/ros2_ws/build/minimal_opcua_test/install.log --single-version-externally-managed install_data --force
+[8.046s] running egg_info
+[8.050s] writing ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/PKG-INFO
+[8.051s] writing dependency_links to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/dependency_links.txt
+[8.052s] writing entry points to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/entry_points.txt
+[8.052s] writing requirements to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/requires.txt
+[8.053s] writing top-level names to ../../build/minimal_opcua_test/minimal_opcua_test.egg-info/top_level.txt
+[8.061s] reading manifest file '../../build/minimal_opcua_test/minimal_opcua_test.egg-info/SOURCES.txt'
+[8.066s] writing manifest file '../../build/minimal_opcua_test/minimal_opcua_test.egg-info/SOURCES.txt'
+[8.067s] running build
+[8.067s] running build_py
+[8.069s] copying minimal_opcua_test/min_write_read_jointstates4.py -> /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test
+[8.071s] copying minimal_opcua_test/min_write_read_jointstates3.py -> /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test
+[8.074s] running install
+[8.075s] running install_lib
+[8.078s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_read.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.079s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_opcua_connect_only.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.080s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/__init__.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.081s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_read_jointstates4.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.081s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_once_only.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.082s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_read_jointstates2.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.083s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/minimal_opcua_node.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.083s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_jointstates.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.084s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_onyl.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.084s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_read_jointstates3.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.085s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_jointstates1.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.086s] copying /home/mugugu/ros2_ws/build/minimal_opcua_test/build/lib/minimal_opcua_test/min_write_read_pose.py -> /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test
+[8.088s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_read.py to min_write_read.cpython-310.pyc
+[8.093s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_opcua_connect_only.py to min_opcua_connect_only.cpython-310.pyc
+[8.096s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/__init__.py to __init__.cpython-310.pyc
+[8.097s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_read_jointstates4.py to min_write_read_jointstates4.cpython-310.pyc
+[8.103s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_once_only.py to min_write_once_only.cpython-310.pyc
+[8.106s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_read_jointstates2.py to min_write_read_jointstates2.cpython-310.pyc
+[8.111s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/minimal_opcua_node.py to minimal_opcua_node.cpython-310.pyc
+[8.115s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_jointstates.py to min_write_jointstates.cpython-310.pyc
+[8.120s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_onyl.py to min_write_onyl.cpython-310.pyc
+[8.123s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_read_jointstates3.py to min_write_read_jointstates3.cpython-310.pyc
+[8.128s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_jointstates1.py to min_write_jointstates1.cpython-310.pyc
+[8.133s] byte-compiling /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test/min_write_read_pose.py to min_write_read_pose.cpython-310.pyc
+[8.140s] running install_data
+[8.141s] copying resource/minimal_opcua_test -> /home/mugugu/ros2_ws/install/minimal_opcua_test/share/ament_index/resource_index/packages
+[8.142s] copying package.xml -> /home/mugugu/ros2_ws/install/minimal_opcua_test/share/minimal_opcua_test
+[8.142s] running install_egg_info
+[8.151s] Copying ../../build/minimal_opcua_test/minimal_opcua_test.egg-info to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages/minimal_opcua_test-0.0.0-py3.10.egg-info
+[8.154s] running install_scripts
+[8.248s] Installing min_opcua_connect_only script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[8.249s] Installing min_write_jointstates script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[8.250s] Installing min_write_jointstates1 script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[8.251s] Installing min_write_jointstates2 script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[8.251s] Installing min_write_jointstates3 script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[8.253s] Installing min_write_jointstates4 script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[8.253s] Installing min_write_once_only script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[8.255s] Installing min_write_onyl script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[8.255s] Installing min_write_read script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[8.255s] Installing min_write_read_pose script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[8.256s] Installing minimal_opcua_node script to /home/mugugu/ros2_ws/install/minimal_opcua_test/lib/minimal_opcua_test
+[8.256s] writing list of installed files to '/home/mugugu/ros2_ws/build/minimal_opcua_test/install.log'
+[8.375s] Invoked command in '/home/mugugu/ros2_ws/src/minimal_opcua_test' returned '0': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/build/minimal_opcua_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/minimal_opcua_test/lib/python3.10/site-packages:/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/minimal_opcua_test build --build-base /home/mugugu/ros2_ws/build/minimal_opcua_test/build install --record /home/mugugu/ros2_ws/build/minimal_opcua_test/install.log --single-version-externally-managed install_data --force

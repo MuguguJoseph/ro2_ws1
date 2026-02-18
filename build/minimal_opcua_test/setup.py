@@ -1,1 +1,0 @@
-/home/mugugu/ros2_ws/src/minimal_opcua_test/setup.py

@@ -1,0 +1,20 @@
+[2.754s] Invoking command in '/home/mugugu/ros2_ws/build/my_cpp_pkg': CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/ros2_ws/install/robot_control_cpp:/home/mugugu/ros2_ws/install/my_robot_bringup:/home/mugugu/ros2_ws/install/my_cpp_pkg:/home/mugugu/ros2_ws/install/turtlesim_catch_them_all:/home/mugugu/ros2_ws/install/my_xarm_control:/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/minimal_opcua_test:/opt/ros/humble /usr/bin/cmake --build /home/mugugu/ros2_ws/build/my_cpp_pkg -- -j8 -l8
+[2.927s] Invoked command in '/home/mugugu/ros2_ws/build/my_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/ros2_ws/install/robot_control_cpp:/home/mugugu/ros2_ws/install/my_robot_bringup:/home/mugugu/ros2_ws/install/my_cpp_pkg:/home/mugugu/ros2_ws/install/turtlesim_catch_them_all:/home/mugugu/ros2_ws/install/my_xarm_control:/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/minimal_opcua_test:/opt/ros/humble /usr/bin/cmake --build /home/mugugu/ros2_ws/build/my_cpp_pkg -- -j8 -l8
+[2.939s] Invoking command in '/home/mugugu/ros2_ws/build/my_cpp_pkg': CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/ros2_ws/install/robot_control_cpp:/home/mugugu/ros2_ws/install/my_robot_bringup:/home/mugugu/ros2_ws/install/my_cpp_pkg:/home/mugugu/ros2_ws/install/turtlesim_catch_them_all:/home/mugugu/ros2_ws/install/my_xarm_control:/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/minimal_opcua_test:/opt/ros/humble /usr/bin/cmake --install /home/mugugu/ros2_ws/build/my_cpp_pkg
+[2.972s] -- Install configuration: ""
+[2.973s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/my_cpp_pkg
+[2.974s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/my_cpp_pkg
+[2.975s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.sh
+[2.975s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/ament_prefix_path.dsv
+[2.977s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.sh
+[2.977s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/environment/path.dsv
+[2.978s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.bash
+[2.979s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.sh
+[2.979s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.zsh
+[2.980s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/local_setup.dsv
+[2.981s] -- Installing: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.dsv
+[2.981s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/ament_index/resource_index/packages/my_cpp_pkg
+[2.982s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig.cmake
+[2.983s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/cmake/my_cpp_pkgConfig-version.cmake
+[2.983s] -- Up-to-date: /home/mugugu/ros2_ws/install/my_cpp_pkg/share/my_cpp_pkg/package.xml
+[2.988s] Invoked command in '/home/mugugu/ros2_ws/build/my_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/ros2_ws/install/robot_control_cpp:/home/mugugu/ros2_ws/install/my_robot_bringup:/home/mugugu/ros2_ws/install/my_cpp_pkg:/home/mugugu/ros2_ws/install/turtlesim_catch_them_all:/home/mugugu/ros2_ws/install/my_xarm_control:/home/mugugu/ros2_ws/install/my_py_pkg:/home/mugugu/ros2_ws/install/minimal_opcua_test:/opt/ros/humble /usr/bin/cmake --install /home/mugugu/ros2_ws/build/my_cpp_pkg

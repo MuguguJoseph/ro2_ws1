@@ -1,0 +1,64 @@
+[0.012s] Invoking command in '/home/mugugu/ros2_ws/build/robot_control_cpp': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/mugugu/ros2_ws/build/robot_control_cpp -- -j8 -l8
+[0.057s] [35m[1mConsolidate compiler generated dependencies of target pick_and_place[0m
+[0.074s] [ 50%] [32mBuilding CXX object CMakeFiles/pick_and_place.dir/src/pick_and_place.cpp.o[0m
+[2.411s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[2.411s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:30:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kexperiment[m[K’ was not declared in this scope
+[2.411s]    30 |     auto arm_node = std::make_shared<[01;31m[Kexperiment[m[K::ExperimentNode>(node, ARM_GROUP);
+[2.411s]       |                                      [01;31m[K^~~~~~~~~~[m[K
+[2.411s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:30:26:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[2.411s]    30 |     auto arm_node = std::[01;31m[Kmake_shared<experiment::ExperimentNode>[m[K(node, ARM_GROUP);
+[2.412s]       |                          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.412s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:30:65:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_shared<<expression error> >(std::shared_ptr<rclcpp::Node>&, std::string&)[m[K’
+[2.412s]    30 |     auto arm_node = [01;31m[Kstd::make_shared<experiment::ExperimentNode>(node, ARM_GROUP)[m[K;
+[2.412s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[2.412s] In file included from [01m[K/usr/include/c++/11/memory:77[m[K,
+[2.412s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+[2.412s]                  from [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:1[m[K:
+[2.412s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)[m[K’
+[2.412s]   875 |     [01;36m[Kmake_shared[m[K(_Args&&... __args)
+[2.412s]       |     [01;36m[K^~~~~~~~~~~[m[K
+[2.412s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[2.412s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:30:65:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.412s]    30 |     auto arm_node = [01;31m[Kstd::make_shared<experiment::ExperimentNode>(node, ARM_GROUP)[m[K;
+[2.412s]       |                     [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[2.412s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:32:30:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[2.413s]    32 |     auto gripper_node = std::[01;31m[Kmake_shared<experiment::ExperimentNode>[m[K(node, GRIPPER_GROUP);
+[2.413s]       |                              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.413s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:32:69:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_shared<experiment>(std::shared_ptr<rclcpp::Node>&, std::string&)[m[K’
+[2.413s]    32 |     auto gripper_node = [01;31m[Kstd::make_shared<experiment::ExperimentNode>(node, GRIPPER_GROUP)[m[K;
+[2.413s]       |                         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~[m[K
+[2.413s] In file included from [01m[K/usr/include/c++/11/memory:77[m[K,
+[2.413s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+[2.413s]                  from [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:1[m[K:
+[2.413s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)[m[K’
+[2.413s]   875 |     [01;36m[Kmake_shared[m[K(_Args&&... __args)
+[2.413s]       |     [01;36m[K^~~~~~~~~~~[m[K
+[2.413s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:875:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[2.413s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:43:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ has not been declared
+[2.413s]    43 |     [01;31m[Kgeometry_msgs[m[K::msg::Pose idler_pick_pose = []
+[2.413s]       |     [01;31m[K^~~~~~~~~~~~~[m[K
+[2.413s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:54:7:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+[2.413s]    54 |     }([01;31m[K)[m[K;
+[2.413s]       |       [01;31m[K^[m[K
+[2.414s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:57:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ has not been declared
+[2.414s]    57 |     [01;31m[Kgeometry_msgs[m[K::msg::Pose idler_place_pose = []
+[2.414s]       |     [01;31m[K^~~~~~~~~~~~~[m[K
+[2.414s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:68:7:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+[2.414s]    68 |     }([01;31m[K)[m[K;
+[2.414s]       |       [01;31m[K^[m[K
+[2.457s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:90:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ has not been declared
+[2.457s]    90 |             [01;31m[Kgeometry_msgs[m[K::msg::Pose pick_pose = idler_pick_pose;
+[2.457s]       |             [01;31m[K^~~~~~~~~~~~~[m[K
+[2.457s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:91:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kgeometry_msgs[m[K’ has not been declared
+[2.457s]    91 |             [01;31m[Kgeometry_msgs[m[K::msg::Pose place_pose = idler_place_pose;
+[2.457s]       |             [01;31m[K^~~~~~~~~~~~~[m[K
+[2.462s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:97:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kpick_pose[m[K’ was not declared in this scope
+[2.462s]    97 |             arm_node->planToTargetPose([01;31m[Kpick_pose[m[K);
+[2.462s]       |                                        [01;31m[K^~~~~~~~~[m[K
+[2.466s] [01m[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:109:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kplace_pose[m[K’ was not declared in this scope
+[2.466s]   109 |             arm_node->planToTargetPose([01;31m[Kplace_pose[m[K);
+[2.466s]       |                                        [01;31m[K^~~~~~~~~~[m[K
+[5.063s] gmake[2]: *** [CMakeFiles/pick_and_place.dir/build.make:76: CMakeFiles/pick_and_place.dir/src/pick_and_place.cpp.o] Error 1
+[5.063s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pick_and_place.dir/all] Error 2
+[5.063s] gmake: *** [Makefile:146: all] Error 2
+[5.066s] Invoked command in '/home/mugugu/ros2_ws/build/robot_control_cpp' returned '2': AMENT_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/mugugu/ros2_ws/build/robot_control_cpp -- -j8 -l8

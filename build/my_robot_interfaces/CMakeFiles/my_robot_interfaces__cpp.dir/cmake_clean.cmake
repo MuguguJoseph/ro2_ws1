@@ -1,5 +1,10 @@
 file(REMOVE_RECURSE
   "CMakeFiles/my_robot_interfaces__cpp"
+  "rosidl_generator_cpp/my_robot_interfaces/msg/activate_robot.hpp"
+  "rosidl_generator_cpp/my_robot_interfaces/msg/detail/activate_robot__builder.hpp"
+  "rosidl_generator_cpp/my_robot_interfaces/msg/detail/activate_robot__struct.hpp"
+  "rosidl_generator_cpp/my_robot_interfaces/msg/detail/activate_robot__traits.hpp"
+  "rosidl_generator_cpp/my_robot_interfaces/msg/detail/activate_robot__type_support.hpp"
   "rosidl_generator_cpp/my_robot_interfaces/msg/detail/hardware_status__builder.hpp"
   "rosidl_generator_cpp/my_robot_interfaces/msg/detail/hardware_status__struct.hpp"
   "rosidl_generator_cpp/my_robot_interfaces/msg/detail/hardware_status__traits.hpp"

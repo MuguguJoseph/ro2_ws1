@@ -1,0 +1,35 @@
+[4.989s] Invoking command in '/home/mugugu/ros2_ws/src/my_py_pkg': CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/ros2_ws/install/robot_control_cpp:/home/mugugu/ros2_ws/install/my_robot_bringup:/home/mugugu/ros2_ws/install/my_cpp_pkg PYTHONPATH=/home/mugugu/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_py_pkg build --build-base /home/mugugu/ros2_ws/build/my_py_pkg/build install --record /home/mugugu/ros2_ws/build/my_py_pkg/install.log --single-version-externally-managed install_data
+[6.222s] running egg_info
+[6.226s] writing ../../build/my_py_pkg/my_py_pkg.egg-info/PKG-INFO
+[6.227s] writing dependency_links to ../../build/my_py_pkg/my_py_pkg.egg-info/dependency_links.txt
+[6.228s] writing entry points to ../../build/my_py_pkg/my_py_pkg.egg-info/entry_points.txt
+[6.229s] writing requirements to ../../build/my_py_pkg/my_py_pkg.egg-info/requires.txt
+[6.230s] writing top-level names to ../../build/my_py_pkg/my_py_pkg.egg-info/top_level.txt
+[6.239s] reading manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'
+[6.245s] writing manifest file '../../build/my_py_pkg/my_py_pkg.egg-info/SOURCES.txt'
+[6.246s] running build
+[6.247s] running build_py
+[6.254s] running install
+[6.256s] running install_lib
+[6.269s] running install_data
+[6.269s] running install_egg_info
+[6.278s] removing '/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg-0.0.0-py3.10.egg-info' (and everything under it)
+[6.279s] Copying ../../build/my_py_pkg/my_py_pkg.egg-info to /home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages/my_py_pkg-0.0.0-py3.10.egg-info
+[6.284s] running install_scripts
+[6.387s] Installing add_two_ints_client script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.388s] Installing add_two_ints_no_oop script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.389s] Installing add_two_ints_server script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.389s] Installing battery script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.390s] Installing compute_area script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.390s] Installing hw_status_publisher script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.391s] Installing led_panel script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.391s] Installing number_publisher script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.392s] Installing plccomm script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.392s] Installing plccomm2 script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.393s] Installing py_node script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.393s] Installing readdata script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.394s] Installing robots_news_station script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.394s] Installing smartphone script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.395s] Installing summernode script to /home/mugugu/ros2_ws/install/my_py_pkg/lib/my_py_pkg
+[6.397s] writing list of installed files to '/home/mugugu/ros2_ws/build/my_py_pkg/install.log'
+[6.534s] Invoked command in '/home/mugugu/ros2_ws/src/my_py_pkg' returned '0': CMAKE_PREFIX_PATH=/home/mugugu/ros2_ws/install/my_robot_interfaces:/home/mugugu/ros2_ws/install/robot_control_cpp:/home/mugugu/ros2_ws/install/my_robot_bringup:/home/mugugu/ros2_ws/install/my_cpp_pkg PYTHONPATH=/home/mugugu/ros2_ws/build/my_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/my_py_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_py_pkg build --build-base /home/mugugu/ros2_ws/build/my_py_pkg/build install --record /home/mugugu/ros2_ws/build/my_py_pkg/install.log --single-version-externally-managed install_data

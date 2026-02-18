@@ -1,3 +1,5 @@
+msg/ActivateRobot.idl
+msg/ActivateRobot.msg
 msg/HardwareStatus.idl
 msg/HardwareStatus.msg
 msg/LedStateArray.idl

@@ -1,1 +1,1 @@
-rclcpp;ament_lint_auto;ament_lint_common
+rclcpp;my_robot_interfaces;turtlesim;sensor_msgs;moveit_nodes_pkg;ament_lint_auto;ament_lint_common

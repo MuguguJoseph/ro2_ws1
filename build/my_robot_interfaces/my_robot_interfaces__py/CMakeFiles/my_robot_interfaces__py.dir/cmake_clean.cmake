@@ -3,6 +3,8 @@ file(REMOVE_RECURSE
   "../rosidl_generator_py/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c"
   "../rosidl_generator_py/my_robot_interfaces/_my_robot_interfaces_s.ep.rosidl_typesupport_introspection_c.c"
   "../rosidl_generator_py/my_robot_interfaces/msg/__init__.py"
+  "../rosidl_generator_py/my_robot_interfaces/msg/_activate_robot.py"
+  "../rosidl_generator_py/my_robot_interfaces/msg/_activate_robot_s.c"
   "../rosidl_generator_py/my_robot_interfaces/msg/_hardware_status.py"
   "../rosidl_generator_py/my_robot_interfaces/msg/_hardware_status_s.c"
   "../rosidl_generator_py/my_robot_interfaces/msg/_led_state_array.py"

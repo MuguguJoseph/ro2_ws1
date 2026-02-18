@@ -1,0 +1,2 @@
+Invoking command in '/home/mugugu/ros2_ws/build/robot_control_cpp': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mugugu/ros2_ws/build/robot_control_cpp -- -j8 -l8
+Invoked command in '/home/mugugu/ros2_ws/build/robot_control_cpp' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/mugugu/ros2_ws/build/robot_control_cpp -- -j8 -l8

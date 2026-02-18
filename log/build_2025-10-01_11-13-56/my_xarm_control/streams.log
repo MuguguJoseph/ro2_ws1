@@ -1,0 +1,21 @@
+[5.507s] Invoking command in '/home/mugugu/ros2_ws/src/my_xarm_control': PYTHONPATH=/home/mugugu/ros2_ws/build/my_xarm_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/my_xarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_xarm_control build --build-base /home/mugugu/ros2_ws/build/my_xarm_control/build install --record /home/mugugu/ros2_ws/build/my_xarm_control/install.log --single-version-externally-managed install_data
+[6.921s] running egg_info
+[6.925s] writing ../../build/my_xarm_control/my_xarm_control.egg-info/PKG-INFO
+[6.926s] writing dependency_links to ../../build/my_xarm_control/my_xarm_control.egg-info/dependency_links.txt
+[6.926s] writing entry points to ../../build/my_xarm_control/my_xarm_control.egg-info/entry_points.txt
+[6.927s] writing requirements to ../../build/my_xarm_control/my_xarm_control.egg-info/requires.txt
+[6.928s] writing top-level names to ../../build/my_xarm_control/my_xarm_control.egg-info/top_level.txt
+[6.935s] reading manifest file '../../build/my_xarm_control/my_xarm_control.egg-info/SOURCES.txt'
+[6.939s] writing manifest file '../../build/my_xarm_control/my_xarm_control.egg-info/SOURCES.txt'
+[6.940s] running build
+[6.941s] running build_py
+[6.943s] running install
+[6.944s] running install_lib
+[6.950s] running install_data
+[6.951s] running install_egg_info
+[6.959s] removing '/home/mugugu/ros2_ws/install/my_xarm_control/lib/python3.10/site-packages/my_xarm_control-0.0.0-py3.10.egg-info' (and everything under it)
+[6.960s] Copying ../../build/my_xarm_control/my_xarm_control.egg-info to /home/mugugu/ros2_ws/install/my_xarm_control/lib/python3.10/site-packages/my_xarm_control-0.0.0-py3.10.egg-info
+[6.969s] running install_scripts
+[7.063s] Installing xarm_motion_planner1 script to /home/mugugu/ros2_ws/install/my_xarm_control/lib/my_xarm_control
+[7.065s] writing list of installed files to '/home/mugugu/ros2_ws/build/my_xarm_control/install.log'
+[7.181s] Invoked command in '/home/mugugu/ros2_ws/src/my_xarm_control' returned '0': PYTHONPATH=/home/mugugu/ros2_ws/build/my_xarm_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mugugu/ros2_ws/install/my_xarm_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_xarm_control build --build-base /home/mugugu/ros2_ws/build/my_xarm_control/build install --record /home/mugugu/ros2_ws/build/my_xarm_control/install.log --single-version-externally-managed install_data

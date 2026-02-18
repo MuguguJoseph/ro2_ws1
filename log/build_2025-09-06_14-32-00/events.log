@@ -1,0 +1,135 @@
+[0.000000] (-) TimerEvent: {}
+[0.000268] (-) JobUnselected: {'identifier': 'minimal_opcua_test'}
+[0.000296] (-) JobUnselected: {'identifier': 'my_cpp_pkg'}
+[0.000315] (-) JobUnselected: {'identifier': 'my_py_pkg'}
+[0.000332] (-) JobUnselected: {'identifier': 'my_robot_bringup'}
+[0.000348] (-) JobUnselected: {'identifier': 'my_robot_interfaces'}
+[0.000363] (-) JobUnselected: {'identifier': 'my_xarm_control'}
+[0.000378] (-) JobUnselected: {'identifier': 'turtlesim_catch_them_all'}
+[0.000396] (robot_control_cpp) JobQueued: {'identifier': 'robot_control_cpp', 'dependencies': OrderedDict([('my_robot_interfaces', '/home/mugugu/ros2_ws/install/my_robot_interfaces')])}
+[0.000417] (robot_control_cpp) JobStarted: {'identifier': 'robot_control_cpp'}
+[0.008817] (robot_control_cpp) JobProgress: {'identifier': 'robot_control_cpp', 'progress': 'cmake'}
+[0.009389] (robot_control_cpp) JobProgress: {'identifier': 'robot_control_cpp', 'progress': 'build'}
+[0.010318] (robot_control_cpp) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/mugugu/ros2_ws/build/robot_control_cpp', '--', '-j8', '-l8'], 'cwd': '/home/mugugu/ros2_ws/build/robot_control_cpp', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'mugugu'), ('LC_TIME', 'sw_KE'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/mugugu/ros2_ws/install/my_robot_interfaces/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/mugugu'), ('OLDPWD', '/home/mugugu'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/terminator.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'sw_KE'), ('MANAGERPID', '1516'), ('SYSTEMD_EXEC_PID', '1679'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '8285'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'mugugu'), ('JOURNAL_STREAM', '8:14731'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'mugugu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/mugugu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/mugugu:@/tmp/.ICE-unix/1650,unix/mugugu:/tmp/.ICE-unix/1650'), ('INVOCATION_ID', '6c6bbe87883444d58a4438ad3076c4d0'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'sw_KE'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('LC_TELEPHONE', 'sw_KE'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.DDH6B3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'sw_KE'), ('TERMINATOR_UUID', 'urn:uuid:489e090f-89e3-42f6-9c92-2becd45591f4'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'sw_KE'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'sw_KE'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/mugugu/ros2_ws/build/robot_control_cpp'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/mugugu/ros2_ws/install/my_robot_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'sw_KE'), ('LC_PAPER', 'sw_KE'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/mugugu/ros2_ws/install/my_robot_interfaces:/opt/ros/humble')]), 'shell': False}
+[0.065348] (robot_control_cpp) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/pick_and_place.dir/src/pick_and_place.cpp.o\x1b[0m\n'}
+[0.099295] (-) TimerEvent: {}
+[0.199630] (-) TimerEvent: {}
+[0.299933] (-) TimerEvent: {}
+[0.400229] (-) TimerEvent: {}
+[0.500560] (-) TimerEvent: {}
+[0.600897] (-) TimerEvent: {}
+[0.701204] (-) TimerEvent: {}
+[0.801529] (-) TimerEvent: {}
+[0.901863] (-) TimerEvent: {}
+[1.002217] (-) TimerEvent: {}
+[1.102531] (-) TimerEvent: {}
+[1.202824] (-) TimerEvent: {}
+[1.303110] (-) TimerEvent: {}
+[1.403451] (-) TimerEvent: {}
+[1.503809] (-) TimerEvent: {}
+[1.604133] (-) TimerEvent: {}
+[1.704513] (-) TimerEvent: {}
+[1.804841] (-) TimerEvent: {}
+[1.905150] (-) TimerEvent: {}
+[2.005486] (-) TimerEvent: {}
+[2.105810] (-) TimerEvent: {}
+[2.206196] (-) TimerEvent: {}
+[2.306578] (-) TimerEvent: {}
+[2.406947] (-) TimerEvent: {}
+[2.431853] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.444699] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:30:38:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kexperiment\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.444831] (robot_control_cpp) StderrLine: {'line': b'   30 |     auto arm_node = std::make_shared<\x1b[01;31m\x1b[Kexperiment\x1b[m\x1b[K::ExperimentNode>(node, ARM_GROUP);\n'}
+[2.444932] (robot_control_cpp) StderrLine: {'line': b'      |                                      \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.445030] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:30:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kparse error in template argument list\n'}
+[2.445131] (robot_control_cpp) StderrLine: {'line': b'   30 |     auto arm_node = std::\x1b[01;31m\x1b[Kmake_shared<experiment::ExperimentNode>\x1b[m\x1b[K(node, ARM_GROUP);\n'}
+[2.445236] (robot_control_cpp) StderrLine: {'line': b'      |                          \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.445340] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:30:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Kmake_shared<<expression error> >(std::shared_ptr<rclcpp::Node>&, std::string&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.445467] (robot_control_cpp) StderrLine: {'line': b'   30 |     auto arm_node = \x1b[01;31m\x1b[Kstd::make_shared<experiment::ExperimentNode>(node, ARM_GROUP)\x1b[m\x1b[K;\n'}
+[2.445580] (robot_control_cpp) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.445685] (robot_control_cpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:77\x1b[m\x1b[K,\n'}
+[2.445788] (robot_control_cpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[2.445891] (robot_control_cpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:1\x1b[m\x1b[K:\n'}
+[2.445992] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:875:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.446096] (robot_control_cpp) StderrLine: {'line': b'  875 |     \x1b[01;36m\x1b[Kmake_shared\x1b[m\x1b[K(_Args&&... __args)\n'}
+[2.446199] (robot_control_cpp) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.446303] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:875:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[2.446407] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:30:65:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[2.446523] (robot_control_cpp) StderrLine: {'line': b'   30 |     auto arm_node = \x1b[01;31m\x1b[Kstd::make_shared<experiment::ExperimentNode>(node, ARM_GROUP)\x1b[m\x1b[K;\n'}
+[2.446629] (robot_control_cpp) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.446728] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:32:30:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kparse error in template argument list\n'}
+[2.446823] (robot_control_cpp) StderrLine: {'line': b'   32 |     auto gripper_node = std::\x1b[01;31m\x1b[Kmake_shared<experiment::ExperimentNode>\x1b[m\x1b[K(node, GRIPPER_GROUP);\n'}
+[2.446916] (robot_control_cpp) StderrLine: {'line': b'      |                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.447010] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:32:69:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Kmake_shared<experiment>(std::shared_ptr<rclcpp::Node>&, std::string&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.447114] (robot_control_cpp) StderrLine: {'line': b'   32 |     auto gripper_node = \x1b[01;31m\x1b[Kstd::make_shared<experiment::ExperimentNode>(node, GRIPPER_GROUP)\x1b[m\x1b[K;\n'}
+[2.447215] (robot_control_cpp) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.447318] (robot_control_cpp) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/memory:77\x1b[m\x1b[K,\n'}
+[2.447427] (robot_control_cpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153\x1b[m\x1b[K,\n'}
+[2.447546] (robot_control_cpp) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:1\x1b[m\x1b[K:\n'}
+[2.447656] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:875:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<_Tp> std::make_shared(_Args&& ...)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.447764] (robot_control_cpp) StderrLine: {'line': b'  875 |     \x1b[01;36m\x1b[Kmake_shared\x1b[m\x1b[K(_Args&&... __args)\n'}
+[2.447865] (robot_control_cpp) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.447965] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/shared_ptr.h:875:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[2.448069] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:43:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kgeometry_msgs\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[2.448183] (robot_control_cpp) StderrLine: {'line': b'   43 |     \x1b[01;31m\x1b[Kgeometry_msgs\x1b[m\x1b[K::msg::Pose idler_pick_pose = []\n'}
+[2.448295] (robot_control_cpp) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.448395] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:54:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K)\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[2.448513] (robot_control_cpp) StderrLine: {'line': b'   54 |     }(\x1b[01;31m\x1b[K)\x1b[m\x1b[K;\n'}
+[2.448616] (robot_control_cpp) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.448710] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:57:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kgeometry_msgs\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[2.448805] (robot_control_cpp) StderrLine: {'line': b'   57 |     \x1b[01;31m\x1b[Kgeometry_msgs\x1b[m\x1b[K::msg::Pose idler_place_pose = []\n'}
+[2.448898] (robot_control_cpp) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.448991] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:68:7:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kexpected primary-expression before \xe2\x80\x98\x1b[01m\x1b[K)\x1b[m\x1b[K\xe2\x80\x99 token\n'}
+[2.449093] (robot_control_cpp) StderrLine: {'line': b'   68 |     }(\x1b[01;31m\x1b[K)\x1b[m\x1b[K;\n'}
+[2.449192] (robot_control_cpp) StderrLine: {'line': b'      |       \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.449293] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[2.449396] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:78:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kusing element_type = struct my_robot_interfaces::msg::ActivateRobot_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kstruct my_robot_interfaces::msg::ActivateRobot_<std::allocator<void> >\x1b[m\x1b[K\xe2\x80\x99} has no member named \xe2\x80\x98\x1b[01m\x1b[Kdata\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.449526] (robot_control_cpp) StderrLine: {'line': b"   78 |             activate_robot = msg->\x1b[01;31m\x1b[Kdata\x1b[m\x1b[K;  // Assuming ActivateRobot.msg has a boolean field named 'data'\n"}
+[2.449634] (robot_control_cpp) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[2.483256] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.483482] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:90:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kgeometry_msgs\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[2.483609] (robot_control_cpp) StderrLine: {'line': b'   90 |             \x1b[01;31m\x1b[Kgeometry_msgs\x1b[m\x1b[K::msg::Pose pick_pose = idler_pick_pose;\n'}
+[2.483722] (robot_control_cpp) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.483831] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:91:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kgeometry_msgs\x1b[m\x1b[K\xe2\x80\x99 has not been declared\n'}
+[2.483941] (robot_control_cpp) StderrLine: {'line': b'   91 |             \x1b[01;31m\x1b[Kgeometry_msgs\x1b[m\x1b[K::msg::Pose place_pose = idler_place_pose;\n'}
+[2.484049] (robot_control_cpp) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.488352] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:97:40:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpick_pose\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.488586] (robot_control_cpp) StderrLine: {'line': b'   97 |             arm_node->planToTargetPose(\x1b[01;31m\x1b[Kpick_pose\x1b[m\x1b[K);\n'}
+[2.488706] (robot_control_cpp) StderrLine: {'line': b'      |                                        \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.493008] (robot_control_cpp) StderrLine: {'line': b'\x1b[01m\x1b[K/home/mugugu/ros2_ws/src/robot_control_cpp/src/pick_and_place.cpp:109:40:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kplace_pose\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.493203] (robot_control_cpp) StderrLine: {'line': b'  109 |             arm_node->planToTargetPose(\x1b[01;31m\x1b[Kplace_pose\x1b[m\x1b[K);\n'}
+[2.493316] (robot_control_cpp) StderrLine: {'line': b'      |                                        \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.507044] (-) TimerEvent: {}
+[2.607364] (-) TimerEvent: {}
+[2.707690] (-) TimerEvent: {}
+[2.807995] (-) TimerEvent: {}
+[2.908361] (-) TimerEvent: {}
+[3.008742] (-) TimerEvent: {}
+[3.109055] (-) TimerEvent: {}
+[3.209372] (-) TimerEvent: {}
+[3.309759] (-) TimerEvent: {}
+[3.410189] (-) TimerEvent: {}
+[3.510522] (-) TimerEvent: {}
+[3.610831] (-) TimerEvent: {}
+[3.711148] (-) TimerEvent: {}
+[3.811497] (-) TimerEvent: {}
+[3.911813] (-) TimerEvent: {}
+[4.012167] (-) TimerEvent: {}
+[4.112496] (-) TimerEvent: {}
+[4.212797] (-) TimerEvent: {}
+[4.313145] (-) TimerEvent: {}
+[4.413507] (-) TimerEvent: {}
+[4.513865] (-) TimerEvent: {}
+[4.614215] (-) TimerEvent: {}
+[4.714580] (-) TimerEvent: {}
+[4.814932] (-) TimerEvent: {}
+[4.915276] (-) TimerEvent: {}
+[5.015614] (-) TimerEvent: {}
+[5.115939] (-) TimerEvent: {}
+[5.216275] (-) TimerEvent: {}
+[5.316622] (-) TimerEvent: {}
+[5.322978] (robot_control_cpp) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/pick_and_place.dir/build.make:76: CMakeFiles/pick_and_place.dir/src/pick_and_place.cpp.o] Error 1\n'}
+[5.323273] (robot_control_cpp) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/pick_and_place.dir/all] Error 2\n'}
+[5.323387] (robot_control_cpp) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[5.326128] (robot_control_cpp) CommandEnded: {'returncode': 2}
+[5.336326] (robot_control_cpp) JobEnded: {'identifier': 'robot_control_cpp', 'rc': 2}
+[5.347100] (-) EventReactorShutdown: {}
